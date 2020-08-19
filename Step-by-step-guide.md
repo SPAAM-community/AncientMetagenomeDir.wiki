@@ -20,6 +20,8 @@ Samples to be added to the AncientMetagenomeDir must be from published studies, 
 If you are contributing already published work by others, rather than your own papers, there is a list of published works which are yet to be added to the AncientMetagenomeDir under the [Issues tab](https://github.com/SPAAM-workshop/AncientMetagenomeDir/issues). Here, you can select papers and assign it to your account:
 
 ![Image 1](assets/tutorials/step_by_step/1.png)
+
+
 _insert 1.png_
 
 ***
