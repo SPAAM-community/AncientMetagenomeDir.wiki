@@ -19,9 +19,6 @@ The slides linked below were created by James Fellows Yates. All the content in 
 Samples to be added to the AncientMetagenomeDir must be from published studies, and should only include sample level information. Preprints often have not made data available and we make the assumption that peer-review has correctly evaluated any submitted metagenome as valid. Samples must also be accessible on public databases (e.g. EBI ENA or NCBI SRA).
 If you are contributing already published work by others, rather than your own papers, there is a list of published works which are yet to be added to the AncientMetagenomeDir under the [Issues tab](https://github.com/SPAAM-workshop/AncientMetagenomeDir/issues). Here, you can select papers and assign it to your account:
 
-![Image 1](https://cdn.rawgit.com/SPAAM-workshop/AncientMetagenomeDir/master/assets/tutorials/step_by_step/1.png)
-
-
 _insert 1.png_
 
 ***
