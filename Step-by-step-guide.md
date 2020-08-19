@@ -68,7 +68,7 @@ If you haven’t already, go to the publication you are working on and have a qu
 When filling in the data, each sample from the publication will get a new row. For guidance on what information to add to each column see the <ins>.README</ins> for a handy guide (each list (e.g. ancientmetagenome-anthropogenic) has its own <ins>.README</ins> so make sure you’re checking the right one). 
 
 ## Some tips
-* Do not add spaces at the end of data entries, for example the <ins>geo_loc_name</ins> column is checked against a predetermined list of countries, so if you type “Netherlands ” rather than just “Netherlands” they’ll be an issue as it won’t match. 
+* Do not add spaces at the end of data entries, for example the "geo_loc_name" column is checked against a predetermined list of countries, so if you type “Netherlands ” rather than just “Netherlands” they’ll be an issue as it won’t match. 
   * To check the columns that must match a predetermined list see [AncientMetagenomeDir/assets/enums/](https://github.com/SPAAM-workshop/AncientMetagenomeDir/tree/master/assets/enums)
 
 * Recording the site latitude and longitude can be a bit tricky if not recorded in the paper. Here’s what you should do if this is the case:
