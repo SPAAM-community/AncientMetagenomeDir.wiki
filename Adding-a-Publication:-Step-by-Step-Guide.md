@@ -178,7 +178,7 @@ If you are recording a species, or material that has not been recorded before, y
 
 # Making a pull request 
 
-So that your additions can be reviewed and merged with the main <ins>.tsv</ins> file, you need to make a pull request (sometimes called PR). If you have just committed, when you go to the <ins>pull requests<ins> tab you will see a banner detailing your branch, click <ins>Compare & pull request</ins>. 
+So that your additions can be reviewed and merged with the main <ins>.tsv</ins> file, you need to make a pull request (sometimes called PR). If you have just committed, when you go to the <ins>pull requests</ins> tab you will see a banner detailing your branch, click <ins>Compare & pull request</ins>. 
 
 <p align=center>
 <img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/18.png" width=75%>
