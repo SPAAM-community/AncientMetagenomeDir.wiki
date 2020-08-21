@@ -100,11 +100,7 @@ When filling in the data, each sample from the publication will get a new row. F
   * If the site name is a local town, or the described site location is near a local town click in the middle of that area and only record the latitude and longitude to 2 decimal places (we usually ask for 3 decimal places when location is well described). If only a very rough location is described or indicated on a map (e.g. a region), put the midpoint and use 2 decimal places
 
 * All dates included will be recorded to the nearest 100 years BP. 
-  * To help you with date conversions from those recorded in different formats, you can use this [Date Conversion tool](https://nikhausmann.shinyapps.io/BP_to_BC_and_more/) by [Nik Hausmann](https://twitter.com/NiklasHausmann). If you want to convert from AD (or CE) to BP then type the date as -BC. For example here I am converting 1700AD to BP: 
-   
-  <p align=center>
-  <img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/9.png" width=40%>
-  </p>
+  * To help you with date conversions from those recorded in different formats, you can use this [Date Conversion tool](https://nikhausmann.shinyapps.io/BP_to_BC_and_more/) by [Nik Hausmann](https://twitter.com/NiklasHausmann). With this tool you can easily convert BC (or BEC) and AD (or CE) dates to BP. It's brilliant! 
 
   * When there is a date range given, I have been calculating the midpoint, and inputting that date into the tool linked above. For example, if the range is 1028 - 1172 CE, the mid point is 1100 CE. This is inputted into the Date Conversion tool under the BC to BP tab as -1100 BC which comes out as 850 BP. This would be rounded up to 900BP for the database.
 
