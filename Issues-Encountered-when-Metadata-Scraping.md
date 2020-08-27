@@ -23,4 +23,4 @@ This page acts as a 'whiteboard' for people to note down common problems they ha
 
 ## Sample Collection Date
 
-- Sample collection date is not frequently reported in a manuscript
+- Sample collection date is not frequently reported in manuscripts
