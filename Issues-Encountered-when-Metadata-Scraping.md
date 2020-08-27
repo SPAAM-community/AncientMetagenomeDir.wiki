@@ -24,3 +24,8 @@ This page acts as a 'whiteboard' for people to note down common problems they ha
 ## Sample Collection Date
 
 - Sample collection date is not frequently reported in manuscripts
+
+
+## Site latitude/longitude
+
+- The latitude/longitude coordinates of sites are not often reported
