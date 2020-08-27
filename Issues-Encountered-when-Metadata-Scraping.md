@@ -13,3 +13,4 @@ This page acts as a 'whiteboard' for people to note down common problems they ha
   - No radiocarbon lab code (like OxA-0000 or MAMS-0000)
   - Only provides ranges (no median midpoint)
   - Reports in AD or BP
+  - No calibration curve reported
