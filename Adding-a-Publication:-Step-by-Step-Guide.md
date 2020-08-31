@@ -99,10 +99,14 @@ When filling in the data, each sample from the publication will get a new row. F
 
   * If the site name is a local town, or the described site location is near a local town click in the middle of that area and only record the latitude and longitude to 2 decimal places (we usually ask for 3 decimal places when location is well described). If only a very rough location is described or indicated on a map (e.g. a region), put the midpoint and use 2 decimal places
 
-* All dates included will be recorded to the nearest 100 years BP. 
+  * If just a Country is listed as the sample location with no further information, input the coordinates of the middle of that particular Country but with no decimal places
+
+* All dates included will be the uncalibrated radiocarbon dates recorded to the nearest 100 years BP. 
   * To help you with date conversions from those recorded in different formats, you can use this [Date Conversion tool](https://nikhausmann.shinyapps.io/BP_to_BC_and_more/) by [Nik Hausmann](https://twitter.com/NiklasHausmann). With this tool you can easily convert BC (or BEC) and AD (or CE) dates to BP. It's brilliant! 
 
   * When there is a date range given, I have been calculating the midpoint, and inputting that date into the tool linked above. For example, if the range is 1028 - 1172 CE, the mid point is 1100 CE. This is inputted into the Date Conversion tool under the BC to BP tab as -1100 BC which comes out as 850 BP. This would be rounded up to 900BP for the database.
+
+  * For samples more recent than 1850, the age should be assigned as 100BP, e.g. something dating to 1944 would be assigned as 100BP
 
 * Be sure to record the correct <ins>archive_accession</ins>. Check out the <ins>.README</ins> where you’ll see a screenshot of where to find the secondary sample accession IDs within different databases. These  normally should be ‘SRA sample’ IDs (i.e. ERS or SRS for the ENA and NCBI SRA respectively), however please ask the coreteam if you are in doubt or have a different archive. **Careful:** You may have multiple ERS/SRS codes per sample as some people upload each library as a different ‘sample’. Always go with the sample accession rather than the run accession, and if there are multiple sample accessions for the same sample combine them in a comma separated list.
 
