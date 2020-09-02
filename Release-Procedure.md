@@ -55,7 +55,7 @@ git push
 Run the following command to make a `.zip` archive containing just the table directories (and contents, changelog, and README(s)).
 
 ```bash
-zip -r AncientMetagenomeDir_v20_09.zip ancientmetagenome-*/ CHANGELOG.md  README.md
+zip -r AncientMetagenomeDir_v20_09.zip ancient*/ CHANGELOG.md  README.md
 ``` 
 
 # Make Release
