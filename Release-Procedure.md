@@ -78,7 +78,6 @@ Then press publish release!
 1) Add zenodo ID in edit release
 2) Update citation as on Zenodo
 2) see below
-
+Remove zip, add new `[]` unreleased version to CHANGELOG
 <--
 
-Remove zip, add new `[]` unreleased version to CHANGELOG
