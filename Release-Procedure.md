@@ -74,10 +74,42 @@ Then press publish release!
 
 # Clean up
 
-<!-- TODO
-1) Add zenodo ID in edit release
-2) Update citation as on Zenodo
-2) see below
-Remove zip, add new `[]` unreleased version to CHANGELOG
-<--
+1. Go to the Zenodo release, press the DOI badge of the latest release (above the 'Versions' panel on the right-hand side bar), and copy the 'Markdown' code.
+2. Go back to the the releases page, and edit the release to add the markdown DOI code at the top of the description and press update.
+3. Back on in your cloned repository, delete the ZIP file.
 
+    ```bash
+    rm Ancient*.zip
+    ```
+
+4. Now re-edit the CHANGELOG to add the next release from the release list _above_ the just made release, and add `[Unreleased]`, including all the subheadings (new publications, corrects etc.). E.g.
+
+```
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+and this project follows to [Calendar Versioning](https://calver.org/).
+
+
+
+## v21.03: Torn of Provins [Unreleased]
+
+### Added
+
+#### Ancient Metagenome: Host Associated
+
+#### Ancient Single Genome: Host Associated
+
+#### Ancient Metagenome: Environmental
+
+#### Ancient Metagenome: Anthropogenic
+
+### Changed
+
+### Removed
+
+## v20.12: Ancient City of Nessebar
+<...>
+```
