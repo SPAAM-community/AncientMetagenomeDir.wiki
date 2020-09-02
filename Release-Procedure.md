@@ -84,32 +84,37 @@ Then press publish release!
 
 4. Now re-edit the CHANGELOG to add the next release from the release list _above_ the just made release, and add `[Unreleased]`, including all the subheadings (new publications, corrects etc.). E.g.
 
-```
-# Changelog
+    ```
+    # Changelog
 
-All notable changes to this project will be documented in this file.
+    All notable changes to this project will be documented in this file.
+    
+    The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+    and this project follows to [Calendar Versioning](https://calver.org/).
+    
+    ## v21.03: Torn of Provins [Unreleased]
+    
+    ### Added
+    
+    #### Ancient Metagenome: Host Associated
+    
+    #### Ancient Single Genome: Host Associated
+    
+    #### Ancient Metagenome: Environmental
+    
+    #### Ancient Metagenome: Anthropogenic
+    
+    ### Changed
+    
+    ### Removed
+    
+    ## v20.12: Ancient City of Nessebar
+    <...>
+    ```
+5. Push changes
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
-and this project follows to [Calendar Versioning](https://calver.org/).
-
-
-
-## v21.03: Torn of Provins [Unreleased]
-
-### Added
-
-#### Ancient Metagenome: Host Associated
-
-#### Ancient Single Genome: Host Associated
-
-#### Ancient Metagenome: Environmental
-
-#### Ancient Metagenome: Anthropogenic
-
-### Changed
-
-### Removed
-
-## v20.12: Ancient City of Nessebar
-<...>
-```
+    ```bash
+    git add README.md
+    git commit -m "Update release info"
+    git push
+    ```
