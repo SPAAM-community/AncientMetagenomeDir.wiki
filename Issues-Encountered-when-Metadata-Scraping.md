@@ -12,7 +12,7 @@ This page acts as a 'whiteboard' for people to note down common problems they ha
   - No uncalibrated date
   - No radiocarbon lab code (like OxA-0000 or MAMS-0000)
   - Only provides ranges (no median midpoint)
-  - Reports in AD or BP
+  - Reports in AD or BP (or both!?!!)
   - No calibration curve reported
 
 ## Sample Codes
@@ -29,3 +29,10 @@ This page acts as a 'whiteboard' for people to note down common problems they ha
 
 - The latitude/longitude coordinates of sites are not often reported
   - Issue when common site name and no additional locality information
+
+## Sequencing Data / Accession Codes
+
+- Range of uploading data types (particularly single genomes)
+- Consensus sequences in github BEAST XML files, not on GenBank
+- Mapped reads only uploaded as FASTQ files
+  - Not reproducible! What if I want to do different pre-proessing/mapping
