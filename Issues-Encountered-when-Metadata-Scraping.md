@@ -15,17 +15,17 @@ This page acts as a 'whiteboard' for people to note down common problems they ha
   - Reports in AD or BP
   - No calibration curve reported
 
-
 ## Sample Codes
 
 - In some cases sample codes reported in the manuscript are not the same codes that are used in data upload to ENA/SRA
+- Multiple sample codes within a paper, difficult to trace
 
 
 ## Sample Collection Date
 
 - Sample collection date is not frequently reported in manuscripts
 
-
 ## Site latitude/longitude
 
 - The latitude/longitude coordinates of sites are not often reported
+  - Issue when common site name and no additional locality information
