@@ -36,3 +36,4 @@ This page acts as a 'whiteboard' for people to note down common problems they ha
 - Consensus sequences in github BEAST XML files, not on GenBank
 - Mapped reads only uploaded as FASTQ files
   - Not reproducible! What if I want to do different pre-proessing/mapping
+-Data stated to be consensus in article, but in GenBank/ENA it is raw data
