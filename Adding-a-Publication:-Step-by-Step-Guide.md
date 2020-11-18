@@ -44,7 +44,7 @@ To begin the process, make a branch that is identical to the <ins>master branch<
 
 ## Excel/Spreadsheet set up
 
-Now you have made the branch make sure you are in it by checking what is written in the grey box at the top of the screenshot below
+Now you have made the branch make sure you are in it by checking what is written in the grey box at the top of the page.
 
 Within the branch you have created, navigate to the subdirectory the paper has been assigned to. This will be one of the following:  
 
@@ -67,20 +67,19 @@ Click the little pencil icon at the top of the <ins>.tsv</ins>, when you hover o
 <img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/5.png" width=75%"
 </p>
 
-This will open up the <ins>.tsv</ins> table in its raw form, copy the first line (make sure you copy all of the first line - scroll right!)
+This will open up the <ins>.tsv</ins> table in its raw form, copy the first line (make sure you copy all of the first line - scroll right!). 
 
 <p align=center>
-<img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/6.png width=75%>
+<img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/6.png" width=75%"
 </p>
 
-Paste this line into a new Excel workbook, this is where we will record all the information for easier copying. In Excel you can then resize the columns and freeze the top row etc. - Whatever makes it easier to work. Then start adding the data entries. 
+Paste this line into a new Excel workbook, this is where we will record all the information for easier copying. In Excel you can then resize the columns and freeze the top row etc. - Whatever makes it easier to work. Then start adding the data entries.
 
 <p align=center>
-<img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/7.png" width=75%>
+<img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/7.png" width=75%"
 </p>
 
 ***
-
 # Collect metadata
 
 If you haven’t already, go to the publication you are working on and have a quick read through, pull up the supplementary data etc. 
