@@ -173,25 +173,27 @@ Commit this change just as you did above:
 
 ## Update enumns
 
-If you are recording a species, or material that has not been recorded before, you will need to add it to the predetermined list (navigate to <ins>AncientMetagenomeDir/assets/enums</ins> and add to the necessary list (see a list's README for specifications). Edit the list in the same way that you edited the <ins>CHANGELOG.md</ins> with the name of the new “thing” (species, material, etc.)
+If you are recording a species, or material that has not been recorded before, you will need to add it to the predetermined list. To do this you will need to create a new branch just for the additional enums. As before, create a new branch from the Master branch, navigate to <ins>AncientMetagenomeDir/assets/enums</ins> and add to the necessary list (see a list's README for specifications). Edit the list in the same way that you edited the <ins>CHANGELOG.md</ins> with the name of the new “thing” (species, material, etc.). 
 
 ***
 
 # Making a pull request 
 
-So that your additions can be reviewed and merged with the main <ins>.tsv</ins> file, you need to make a pull request (sometimes called PR). If you have just committed, when you go to the <ins>pull requests</ins> tab you will see a banner detailing your branch, click <ins>Compare & pull request</ins>. 
+So that your additions can be reviewed and merged with the main <ins>.tsv</ins> file, you need to make a pull request (sometimes called PR). If you have just committed, when you go to the <ins>pull requests</ins> tab you will see a banner detailing your branch, click <ins>Compare & pull request</ins>. You also need make a pull request for the branch you made to update the enums (if applicable). 
 
 <p align=center>
 <img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/18.png" width=75%>
 </p>
 
-Then you will need to fill out a short form saying what you have done and summarising what information you are adding. Just put an x in between the correct square brackets (make sure there is no space: [x] and not [x ], You can also tick the boxes by clicking after opening): 
+Then you will need to fill out a short form saying what you have done and summarising what information you are adding. Just put an x in between the correct square brackets (make sure there is no space: [x] and not [x ], or you can also tick the boxes by clicking after opening): 
 
 <p align=center>
 <img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/19.png" width=75%>
 </p>
 
-Only fill the boxes _before/until_ the <ins>Correction</ins> header, this bit is for the reviewers. You can leave the box for <ins>"Does your PR pass validation checks?"<ins> blank.
+Only fill the boxes _before/until_ the <ins>Correction</ins> header, this bit is for the reviewers. 
+
+Here there will be the option to tell the reviewer you need new enums adding. Tick the box for <ins>"(If applicable) Made a separate PR to add new categories to controlled lists (stored under /assets/enums, e.g. material or archive)? If so the corresponding PR is here:"<ins> and add the name of the branch you created for the enums addition.
 
 Click <ins>Create pull request</ins>
 
