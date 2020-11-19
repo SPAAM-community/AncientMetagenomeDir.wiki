@@ -162,7 +162,7 @@ As before, click the little pencil to <ins>edit</ins> this file:
 Add the details of the publication you are working on to the bottom of the row of the given list, following the same format as above. You need to include the first author surname, date and the DOI: 
 
 <p align=center>
-<img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/16.png" width=75%>
+<img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/16a.png" width=75%>
 </p>
 
 Commit this change just as you did above:
@@ -188,7 +188,7 @@ So that your additions can be reviewed and merged with the main <ins>.tsv</ins> 
 Then you will need to fill out a short form saying what you have done and summarising what information you are adding. Just put an x in between the correct square brackets (make sure there is no space: [x] and not [x ], or you can also tick the boxes by clicking after opening): 
 
 <p align=center>
-<img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/19.png" width=75%>
+<img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/19a.png" width=75%>
 </p>
 
 Only fill the boxes _before/until_ the <ins>Correction</ins> header, this bit is for the reviewers. 
@@ -219,23 +219,13 @@ You can see in the screenshot above that Ziesemer 2015 has a little red cross by
 
 So what do you do when you have a little red cross?
 
-To view the error (and then hopefully fix it) click on your branch under the <ins>Pull request</ins> tab. From here click on the <ins>Checks</ins> tab, then click <ins>check_dataset</ins> in the side bar shown below.
+To view the error (and then hopefully fix it) click on your branch under the <ins>Pull request</ins> tab. Scroll down to under the PR form you filled in, here you will see comments from the <ins>github-actions</ins> bot detailing your error:
 
 <p align=center>
-<img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/22.png" width=75%>
+<img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/22a.png" width=75%>
 </p>
 
-This will take you to the <ins>Actions</ins> tab, from here expand <ins>check_dataset</ins> and click on the bar below. In my example below, I clicked on <ins>ancientMetagenomeDirCheck</ins>. This will open up some code in the right hand window:
-
-<p align=center>
-<img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/23.png" width=75%>
-<p>
-
-Look for the line which gives a <ins>ValidationError</ins>, here it will explain what is wrong. In the example here ‘dental calculus ‘ is not a recognised term. This is because the entry in AncientMetagenomeDir/assets/enums/ lists ‘dental calculus’. Can you see what's wrong? My data entry has a space at the end - oops! 
-
-<p align=center>
-<img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/24.png" width=75%>
-</p>
+Here you can see the specific line the error appears and what is wrong. In the example above ‘skull‘ and 'Rattus rattus' are not recognised terms. This is because they are not listed in AncientMetagenomeDir/assets/enums/. When my enums branch is merged this won't be a problem. 
 
 To fix this, we need to go back to the <ins>.tsv</ins> and delete that extra space with a new commit. When this is done **do not make another pull request**, instead go back to the <ins>Pull request</ins> tab where the checks will be automatically run again (i.e. github assumes anything on your branch is a part of the PR, so changes after opening of the PR are automatically updated).
 If you have an orange dot, it means the checks are running:
@@ -250,7 +240,7 @@ After the checks, if you get another red cross, repeat the steps listed in <ins>
 <img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/26.png" width=75%>
 </p>
 
-Request as reviewer (see below) @spaam-workshop/ancientmetagenomdir-coreteam if you have any difficulties.
+Request @spaam-workshop/ancientmetagenomdir-coreteam as a reviewer (see below) if you have any difficulties.
 
 ***
 
