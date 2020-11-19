@@ -103,7 +103,7 @@ When filling in the data, each sample from the publication will get a new row. F
 * All dates included will be the uncalibrated radiocarbon dates recorded to the nearest 100 years BP. 
   * To help you with date conversions from those recorded in different formats, you can use this [Date Conversion tool](https://nikhausmann.shinyapps.io/BP_to_BC_and_more/) by [Nik Hausmann](https://twitter.com/NiklasHausmann). With this tool you can easily convert BC (or BEC) and AD (or CE) dates to BP. It's brilliant! 
 
-  * When there is a date range given, I have been calculating the midpoint, and inputting that date into the tool linked above. For example, if the range is 1028 - 1172 CE, the mid point is 1100 CE. This is inputted into the Date Conversion tool under the BC to BP tab as -1100 BC which comes out as 850 BP. This would be rounded up to 900BP for the database.
+  * When there is a date range given, I have been calculating the midpoint, and inputting that date into the tool linked above. For example, if the range is 1028 - 1172 CE, the mid point is 1100 CE. This is inputted into the Date Conversion tool under the AD to BP tab which comes out as 850 BP. This would be rounded up to 900BP for the database.
 
   * For samples more recent than 1850, the age should be assigned as 100BP, e.g. something dating to 1944 would be assigned as 100BP
 
