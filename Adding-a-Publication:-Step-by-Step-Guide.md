@@ -22,9 +22,9 @@ The slides linked below were created by James Fellows Yates. All the content in 
 # Selecting and assigning publications
 
 Samples to be added to the AncientMetagenomeDir must be from published studies, and entries should only include sample level information. Preprints often have not made data available and we make the assumption that peer-review has correctly evaluated any submitted metagenome as valid. Samples must also be accessible on public databases (e.g. EBI ENA or NCBI SRA).
-If would like to contribute already published work by others, rather than your own papers, there is a list of published works which are yet to be added to the AncientMetagenomeDir under the [Issues tab](https://github.com/SPAAM-workshop/AncientMetagenomeDir/issues). If the publication is not yet there (either under open or close issues), feel free to make an issue.
+If would like to contribute already published work by others, rather than your own papers, there is a list of published works which are yet to be added to the AncientMetagenomeDir under the [Issues tab](https://github.com/SPAAM-workshop/AncientMetagenomeDir/issues). If the publication is not yet there (either under open or close issues), feel free to make an issue, and request feedback from (@spaamworkshop/ancientmetagenomedir-coreteam) so the community can evaluate if the publication is valid for inclusion.
 
-Once you've selected a publication you would like to add, you can select papers and assign it to your account (so others know you're working on it!):
+Once a publication is approved, and you've selected a publication you would like to add, you can select papers and assign it to your account (so others know you're working on it!):
 
 <p align=center>
 <img src="https://raw.githubusercontent.com/SPAAM-workshop/AncientMetagenomeDir/master/assets/tutorials/step_by_step/1.png" width=75%>
@@ -175,6 +175,8 @@ Commit this change just as you did above:
 
 If you are recording a species, or material that has not been recorded before, you will need to add it to the predetermined list. To do this you will need to create a new branch just for the additional enums. As before, create a new branch from the Master branch, navigate to <ins>AncientMetagenomeDir/assets/enums</ins> and add to the necessary list (see a list's README for specifications). Edit the list in the same way that you edited the <ins>CHANGELOG.md</ins> with the name of the new “thing” (species, material, etc.). 
 
+If you're not sure whether you need to update a list, don't worry - you will be informed during validation checks (see [below](#identifying-problems-and-fixing-failed-checks)!).
+
 ***
 
 # Making a pull request 
@@ -185,15 +187,17 @@ So that your additions can be reviewed and merged with the main <ins>.tsv</ins> 
 <img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/18.png" width=75%>
 </p>
 
-Then you will need to fill out a short form saying what you have done and summarising what information you are adding. Just put an x in between the correct square brackets (make sure there is no space: [x] and not [x ], or you can also tick the boxes by clicking after opening): 
+Then you will need to fill out a short form saying what you have done and summarising what information you are adding. Just put an x in between the correct square brackets (make sure there is no space: [x] and not [x ], or you can also tick the boxes by clicking after opening).
+
+Also look out for markdown comments that ask you to replace comments with some information e.g. to post the number of the proposed publication issue ID. Markdown comments look like this `<!-- SOME COMMENT -->`.
 
 <p align=center>
 <img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/19a.png" width=75%>
 </p>
 
-Only fill the boxes _before/until_ the <ins>Correction</ins> header, this bit is for the reviewers. 
+Only fill the boxes _before/until_ the <ins>Correction</ins> header, this bit is only if you're making a correction to a previously submitted and merged publication. 
 
-Here there will be the option to tell the reviewer you need new enums adding. Tick the box for <ins>"(If applicable) Made a separate PR to add new categories to controlled lists (stored under /assets/enums, e.g. material or archive)? If so the corresponding PR is here:"<ins> and add the name of the branch you created for the enums addition.
+In the checklist, there will also be the option to tell the reviewer you need new enums adding. Tick the box for <ins>"(If applicable) Made a separate PR to add new categories to controlled lists (stored under /assets/enums, e.g. material or archive)? If so the corresponding PR is here:"<ins> and add the name of the branch you created for the enums addition. See [below](#identifying-problems-and-fixing-failed-checks), if you're still unsure if you need to make a enum PR. (You can always edit your PR comment after making the PR!).
 
 Click <ins>Create pull request</ins>
 
@@ -225,9 +229,9 @@ To view the error (and then hopefully fix it) click on your branch under the <in
 <img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/22a.png" width=75%>
 </p>
 
-Here you can see the specific line the error appears on and what is wrong. In the example above ‘skull‘ and 'Rattus rattus' are not recognised terms. This is because they are not listed in AncientMetagenomeDir/assets/enums/. When my enums branch is merged this won't be a problem. 
+Here you can see the specific line the error appears on and what is wrong. In the example above ‘skull‘ and 'Rattus rattus' are not recognised terms. This is because they are not listed in AncientMetagenomeDir/assets/enums/. When my enums branch is merged this won't be a problem. See [above](#update-enumns) for instructions on how to update the enum.
 
-To fix this, we need to go back to the <ins>.tsv</ins> and delete that extra space with a new commit. When this is done **do not make another pull request**, instead go back to the <ins>Pull request</ins> tab where the checks will be automatically run again (i.e. github assumes anything on your branch is a part of the PR, so changes after opening of the PR are automatically updated).
+Another common mistake made in the main TSV is leaving a space at the end of a controlled field, e.g. in the country name. To fix this, we need to go back to the <ins>.tsv</ins> and delete that extra space with a new commit. When this is done **do not make another pull request**, instead go back to the <ins>Pull request</ins> tab where the checks will be automatically run again (i.e. github assumes anything on your branch is a part of the PR, so changes after opening of the PR are automatically updated).
 If you have an orange dot, it means the checks are running:
 
 <p align=center>
@@ -246,7 +250,7 @@ Request @spaam-workshop/ancientmetagenomdir-coreteam as a reviewer (see below) i
 
 # Request reviewers
 
-The final step is to request reviewers, click on your pull request and then click the little cog next to <ins>Reviewers</ins> on the right hand banner. To find reviewers, post a message in the slack group and find a willing volunteer! To add reviewers simply click their names in the drop down box shown below. If in doubt, request @spaam-workshop/ancientmetagenomedir-coreteam.
+The final step is to request reviewers, click on your pull request and then click the little cog next to <ins>Reviewers</ins> on the right hand banner. To find reviewers, post a message in the slack group and find a willing volunteer! To add reviewers simply click their names in the drop down box shown below. If in doubt, request @spaam-workshop/ancientmetagenomedir-coreteam, or request a sub-field specific team (see the suggestions in the PR comment box).
 
 <p align=center>
 <img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/27.png" width=75%>
