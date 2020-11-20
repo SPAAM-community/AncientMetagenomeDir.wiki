@@ -197,7 +197,7 @@ Also look out for markdown comments that ask you to replace comments with some i
 
 Only fill the boxes _before/until_ the <ins>Correction</ins> header, this bit is only if you're making a correction to a previously submitted and merged publication. 
 
-In the checklist, there will also be the option to tell the reviewer you need new enums adding. Tick the box for <ins>"(If applicable) Made a separate PR to add new categories to controlled lists (stored under /assets/enums, e.g. material or archive)? If so the corresponding PR is here:"<ins> and add the name of the branch you created for the enums addition. See [below](#identifying-problems-and-fixing-failed-checks), if you're still unsure if you need to make a enum PR. (You can always edit your PR comment after making the PR!).
+In the checklist, there will also be the option to tell the reviewer you need new enums adding. Tick the box for <ins>"(If applicable) Made a separate PR to add new categories to controlled lists (stored under /assets/enums, e.g. material or archive)? If so the corresponding PR is here:"</ins> and add pull request ID you created for the enums addition. See [below](#identifying-problems-and-fixing-failed-checks), if you're still unsure if you need to make a enum PR. (You can always edit your PR comment after making the PR!).
 
 Click <ins>Create pull request</ins>
 
