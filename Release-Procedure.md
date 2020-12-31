@@ -18,6 +18,7 @@ Change into the pulled directory
 cd AncientMetagenomeDir
 ```
 
+> :warning: if you are pulling (rather than cloning), make sure you're on the `master` branch.
 
 Update the `Latest Release` badge on ~line 6, e.g.
 
@@ -47,15 +48,23 @@ to
 Push these changes to master
 
 ```bash
-git add README.md
-git commit -m "Update release info"
+git add README.md CHANGELOG.md
+git commit -m "Update versions for release"
 git push
 ```
 
-Run the following command to make a `.zip` archive containing just the table directories (and contents, changelog, and README(s)).
+Once pushed, monitor the GitHub repository for the GitHub Actions check on master until it goes green against the latest commit from 'actions-user' - this is to ensure you have the final stats images from the auto-updater. 
+
+Once you get the tick, pull the repository one last time:
 
 ```bash
-zip -r AncientMetagenomeDir_v20_09.zip ancient*/ CHANGELOG.md  README.md
+git pull
+```
+
+Run the following command to make a `.zip` archive containing just the table directories (and contents, changelog, final images, and README(s)).
+
+```bash
+zip -r AncientMetagenomeDir_v20_12.zip ancient*/ CHANGELOG.md README.md assets/analysis/live/*.{pdf,png}
 ``` 
 
 # Make Release
@@ -66,7 +75,7 @@ Fill in the release information as in this example:
 
 Tag: v20.09
 Release Title: v20.09: Ancient Ksour of Ouadane
-Describe this release: A release description with some basic stats (can be generated the R notebook from `assets/analysis`), and the information from the milestone (see above).
+Describe this release: A release description with some basic stats (can be generated the R notebook from `assets/analysis`), and the information from the milestone (see above), and also the description for the corresponding UNESCO information page of the release name (see other releases as examples).
 
 Upload the ZIP file in the 'Attach binaries' section.
 
