@@ -20,7 +20,7 @@ cd AncientMetagenomeDir
 
 > :warning: if you are pulling (rather than cloning), make sure you're on the `master` branch.
 
-Update the `Latest Release` badge on ~line 6, e.g.
+Update the `Latest Release` badge on ~line 6 of the `README` file, e.g.
 
 ```markdown
 [![latest_release](https://img.shields.io/badge/Latest%20Release-v20.09-yellow)](https://github.com/SPAAM-workshop/AncientMetagenomeDir/releases)
