@@ -64,7 +64,7 @@ git pull
 Run the following command to make a `.zip` archive containing just the table directories (and contents, changelog, final images, and README(s)).
 
 ```bash
-zip -r AncientMetagenomeDir_v20_12.zip ancient*/ CHANGELOG.md README.md assets/analysis/live/*.{pdf,png}
+zip -r AncientMetagenomeDir_v20_12.zip ancient*/ CHANGELOG.md README.md assets/analysis/live/*.svg
 ``` 
 
 # Make Release
