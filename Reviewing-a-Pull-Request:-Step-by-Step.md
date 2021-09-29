@@ -39,7 +39,7 @@ Within a given PR page, you should a variety of information that should help you
    * Sometimes also links to the SRA/ENA project may also be posted.
 4. The main description or the right-hand side bar will normally have the corresponding GitHub Issue.
    * This is where the paper was originally recommended for inclusion.
-   * It make include extra information or discussions that may be relevant.
+   * It may include extra information or discussions that may be relevant.
 
 In addition, we suggest opening the following web pages (either as tabs or windows) before you start:
 
