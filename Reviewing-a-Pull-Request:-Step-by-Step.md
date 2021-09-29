@@ -17,17 +17,19 @@ The directory is accessed via Github. To follow these instructions you will need
 
 Each submission of metadata is 'proposed' by a GitHub **pull request** (also known as PRs). On the repository, open the [Pull requests tab](https://github.com/SPAAM-community/AncientMetagenomeDir/pulls).
 
-
+![GitHub Pull Request tab and page](https://github.com/SPAAM-community/AncientMetagenomeDir/raw/master/assets/tutorials/step_by_step_review/01-pr_page.png)
 
 If there are any open PRs, these will be listed here, and will have the basic publication information in the title of the pull request, e.g. `Guellil2020` or `Add Ottoni 2021`.
 
 Click on a corresponding PR that does not have the `approved` label below the PR title that you wish to review.
 
-
+![Already reviewed and approved PR](https://github.com/SPAAM-community/AncientMetagenomeDir/raw/master/assets/tutorials/step_by_step_review/02-approved_example.png)
 
 ## Preparation or review
 
 Within a given PR page, you should a variety of information that should help you get ready.
+
+![Contents of a PR](https://github.com/SPAAM-community/AncientMetagenomeDir/raw/master/assets/tutorials/step_by_step_review/03-example_pr_age.png)
 
 1. The tick boxes in the main description should tell you whether this is a `New Publication` or a `Correction` to an already existing sample metadata entry.
 2. The tick boxes will also indicate which AncientMetagenomeDir category the publication is for.
@@ -38,7 +40,6 @@ Within a given PR page, you should a variety of information that should help you
 4. The main description or the right-hand side bar will normally have the corresponding GitHub Issue.
    * This is where the paper was originally recommended for inclusion.
    * It make include extra information or discussions that may be relevant.
-5. 
 
 In addition, we suggest opening the following web pages (either as tabs or windows) before you start:
 
@@ -59,7 +60,9 @@ The first step before reviewing is checking whether the submission has passed th
 
 You can normally see this on the main PR tab of the whole repository (where all PRs are listed), as each PR should have either a ✅ (green tick/check mark, passed), 🟡 (yellow circle, tests running), or ❌ (red cross, tests failed).
 
-You can also check the discussion thread of a given PR itself. You should scroll to the bottom of the page, and see if there either the `All checks have passed` message in the `Review Required` box, or check the last comment from the `github-actions` bot. A successfully passing check should have `All is good, no errors were found !`, for all three lists (Metagenome Host Associated, Single Genome Host Associated, Metagenome Environmental).
+You can also check the discussion thread of a given PR itself. You should scroll to the bottom of the page, and see if there either the `All checks have passed` message in the `Review Required` box, or check the last comment from the `github-actions` bot. 
+
+A successfully passing check should have `All is good, no errors were found !`, for all three lists (Metagenome Host Associated, Single Genome Host Associated, Metagenome Environmental).
 
 * If you see **errors** reported for any of the lists:
   * follow up with the person who opened the PR whether the PR is ready yet or if they have any problems
@@ -69,11 +72,20 @@ You can also check the discussion thread of a given PR itself. You should scroll
   * Message James on Slack or leave a comment pinging `@jfy133` to investigate
 * If **`All is good!`** for all three, you can start reviewing!
 
+_Example of automated check errors_
+
+![Errored automated check](https://github.com/SPAAM-community/AncientMetagenomeDir/raw/master/assets/tutorials/step_by_step_review/04-check_errors.png)
+
+_Example of automated check passing_
+
+![Passed automated check](https://github.com/SPAAM-community/AncientMetagenomeDir/raw/master/assets/tutorials/step_by_step_review/05-check_allgood.png)
+
+
 ## Finding the submission entries
 
 To see the submission files itself, scroll to the top of the PR page, and click on the `Files changed` tab (next to Conversation, Checks etc.).
 
-
+![Files changed tab of PR page](https://github.com/SPAAM-community/AncientMetagenomeDir/raw/master/assets/tutorials/step_by_step_review/06-pr_changed.png)
 
 Here, you should normally see only two files changed.
 
@@ -88,14 +100,26 @@ To review a PR, there are different ways of making feedback.
 3. (Optional) Make comments or suggestions of specific lines (you can make as many or as few as you wish).
     1. Hover your cursor on the corresponding line.
     2. You should see a blue button with a white cross in it (➕) on the left hand side.
+
+        ![Files changed tab of PR page](https://github.com/SPAAM-community/AncientMetagenomeDir/raw/master/assets/tutorials/step_by_step_review/07-singleedit_bluebutton.png)
+
     3. When you press the button, or click the button and across drag multiple lines, it gives you a comment box.
+
+        ![Files changed tab of PR page](https://github.com/SPAAM-community/AncientMetagenomeDir/raw/master/assets/tutorials/step_by_step_review/09-multilineedit.png)
+
     4. Post questions or comments about a line the comment box.
     5. To make a suggestion question, press the 'Suggestion' icon on the toolbar (file icon with + and - inside it).
     6. This will open a markdown code block which you can edit, and thus propose the change to the PR submitter.
+
+        ![Files changed tab of PR page](https://github.com/SPAAM-community/AncientMetagenomeDir/raw/master/assets/tutorials/step_by_step_review/08-example_single_edit.png)
+
     7. Press `Start a review`/`Add review comment` (if already started) to save the specific comment.
 4. To make general comments, e.g. for repeated or broad suggestions, press the green `Review changes` button in the top right.
    * Any comments written in the box are saved until you complete the review.
    * You can repeatedly open the general comment box as many times as you want throughout the review until you are finished and press `Submit review`.
+
+                ![Files changed tab of PR page](https://github.com/SPAAM-community/AncientMetagenomeDir/raw/master/assets/tutorials/step_by_step_review/10-general_comments.png)
+
 5. To complete the review press the green `Review changes` button, leave any final general comments, select approval/request changes as necessary and press `Submit review`.
    * All specific line changes will also be saved in the review.
 
