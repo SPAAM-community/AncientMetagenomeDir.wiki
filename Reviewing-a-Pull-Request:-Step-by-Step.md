@@ -34,7 +34,7 @@ Within a given PR page, you should a variety of information that should help you
 1. The tick boxes in the main description should tell you whether this is a `New Publication` or a `Correction` to an already existing sample metadata entry.
 2. The tick boxes will also indicate which AncientMetagenomeDir category the publication is for.
 3. The main description will also normally have the URL or DOI to the publication.
-   * If only the DOI is present, just append [`https://doi.org/](https://doi.org/`) to the beginning, e.g., `10.1371/journal.ppat.1009886` becomes [`https://doi.org/10.1371/journal.ppat.1009886`](https://doi.org/10.1371/journal.ppat.1009886).
+   * If only the DOI is present, just append [`https://doi.org/`](https://doi.org/) to the beginning, e.g., `10.1371/journal.ppat.1009886` becomes [`https://doi.org/10.1371/journal.ppat.1009886`](https://doi.org/10.1371/journal.ppat.1009886).
    * If you use Chrome, you can use extensions such as `DOI Resolver` to make the link for you.
    * Sometimes also links to the SRA/ENA project may also be posted.
 4. The main description or the right-hand side bar will normally have the corresponding GitHub Issue.
