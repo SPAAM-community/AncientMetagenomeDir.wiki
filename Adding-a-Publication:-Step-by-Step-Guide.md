@@ -9,7 +9,7 @@ The AncientMetagenomeDir is a project led by the [SPAAM community](https://spaam
 * To have a Github account 
 * To be logged into that Github account 
 * Be a member of the SPAAM-workshop organization
-  * Contact any of the coreteam (@spaamworkshop/ancientmetagenomedir-coreteam) or James Fellows Yates (fellows@shh.mpg.de) to be added. 
+  * Contact any of the coreteam (@spaamworkshop/ancientmetagenomedir-coreteam) or James Fellows Yates (jfy133@gmail.com) to be added. 
 
 ## Slides
 
