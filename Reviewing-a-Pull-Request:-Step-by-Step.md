@@ -4,12 +4,12 @@ The AncientMetagenomeDir is a project led by the [SPAAM community](https://spaam
 
 As a part of the quality control steps to ensure the information added to the repository are as a accurate as possible, in addition to automated consistency checks, each submission undergoes peer-review by other members of the AncientMetagenomeDir project.
 
-This walkthrough serves as a guide to how to peer-review submissions of sample (and in the future, library) metadata submissions
+This walkthrough serves as a guide to how to peer-review submissions of sample (and in the future, library) metadata submissions.
 
 The directory is accessed via Github. To follow these instructions you will need:
 
-* To have a GitHub account
-* To be logged into that Github account
+* To have a GitHub account.
+* To be logged into that Github account.
 * Be a member of the SPAAM-workshop organization
   * Contact any of the coreteam (@spaamworkshop/ancientmetagenomedir-coreteam) or James Fellows Yates (jfy133@gmail.com) to be added.
 
@@ -17,9 +17,13 @@ The directory is accessed via Github. To follow these instructions you will need
 
 Each submission of metadata is 'proposed' by a GitHub **pull request** (also known as PRs). On the repository, open the [Pull requests tab](https://github.com/SPAAM-community/AncientMetagenomeDir/pulls).
 
+
+
 If there are any open PRs, these will be listed here, and will have the basic publication information in the title of the pull request, e.g. `Guellil2020` or `Add Ottoni 2021`.
 
 Click on a corresponding PR that does not have the `approved` label below the PR title that you wish to review.
+
+
 
 ## Preparation or review
 
@@ -27,21 +31,25 @@ Within a given PR page, you should a variety of information that should help you
 
 1. The tick boxes in the main description should tell you whether this is a `New Publication` or a `Correction` to an already existing sample metadata entry.
 2. The tick boxes will also indicate which AncientMetagenomeDir category the publication is for.
-3. The main description will also normally have the URL or DOI to the publication
-   * If only the DOI is present, just append [`https://doi.org/](https://doi.org/`) to the beginning, e.g., `10.1371/journal.ppat.1009886` becomes [`https://doi.org/10.1371/journal.ppat.1009886`](https://doi.org/10.1371/journal.ppat.1009886)
+3. The main description will also normally have the URL or DOI to the publication.
+   * If only the DOI is present, just append [`https://doi.org/](https://doi.org/`) to the beginning, e.g., `10.1371/journal.ppat.1009886` becomes [`https://doi.org/10.1371/journal.ppat.1009886`](https://doi.org/10.1371/journal.ppat.1009886).
    * If you use Chrome, you can use extensions such as `DOI Resolver` to make the link for you.
-4. The main description or the side bar will normally have the corresponding GitHub Issue
-   * This is where the paper was originally recommended for inclusion
-   * It make include extra information or discussions that may be relevant
-5. blah
+   * Sometimes also links to the SRA/ENA project may also be posted.
+4. The main description or the right-hand side bar will normally have the corresponding GitHub Issue.
+   * This is where the paper was originally recommended for inclusion.
+   * It make include extra information or discussions that may be relevant.
+5. 
 
 In addition, we suggest opening the following web pages (either as tabs or windows) before you start:
 
-1. The page of the journal article itself
-2. Any possibly supplementary information (either PDF or tables) that you think may have any relevant information
-3. The project page of data of the given raw data repository (e.g., the ENA or SRA sequence read archives)
-4. The README guidelines of the corresponding AncientMetagenomeDir list
-   1. This can be loaded from the links in the tick boxes of the main PR description
+1. The page of the journal article itself.
+2. Any possibly supplementary information (either PDF or tables) that you think may have any relevant information.
+3. The project page of data of the given raw data repository (e.g., the ENA or SRA sequence read archives).
+   * You may have to get the project accession ID from the journal article itself, or the pull request `archive_project_accession` column (see below).
+   * For the ENA you can load the project's metadata table by searching for the project accession ID [here](https://www.ebi.ac.uk/ena/browser/). You may need to customise the columns to get all the necessary information (check an AncientMetagenomeDir list's README to see relevant columns).
+   * For the SRA you can load the proejct's metadata page by searching the project accession ID [here](https://www.ncbi.nlm.nih.gov/sra).
+4. The README guidelines of the corresponding AncientMetagenomeDir list.
+   * This can be opened from the `README` links in the tick boxes of the main PR description.
 
 ## Carrying out a review
 
@@ -65,6 +73,8 @@ You can also check the discussion thread of a given PR itself. You should scroll
 
 To see the submission files itself, scroll to the top of the PR page, and click on the `Files changed` tab (next to Conversation, Checks etc.).
 
+
+
 Here, you should normally see only two files changed.
 
 These should be the `CHANGELOG` file and a TSV file of the corresponding list.
@@ -73,21 +83,21 @@ These should be the `CHANGELOG` file and a TSV file of the corresponding list.
 
 To review a PR, there are different ways of making feedback.
 
-1. Firstly, press the green `Review changes` button in the top right
-2. When scrolling through the page, you can press the 'Read file' tick box for each file to keep track what you've already read
-3. (Optional) Make comments or suggestions of specific lines (you can make as many or as few as you wish)
-    1. Hover your cursor on the corresponding line
+1. Firstly, press the green `Review changes` button in the top right.
+2. When scrolling through the page, you can press the `files viewed` tick box (top right) for each file to keep track what you've already read.
+3. (Optional) Make comments or suggestions of specific lines (you can make as many or as few as you wish).
+    1. Hover your cursor on the corresponding line.
     2. You should see a blue button with a white cross in it (➕) on the left hand side.
-    3. When you press the button, or click the button and across drag multiple lines, it gives you a comment box
-    4. Post questions or comments about a line the comment box
-    5. To make a suggestion question, press the 'Suggestion' icon on the toolbar (file icon with + and - inside it)
-    6. This will open a markdown code block which you can edit, and thus propose the change to the PR submitter
+    3. When you press the button, or click the button and across drag multiple lines, it gives you a comment box.
+    4. Post questions or comments about a line the comment box.
+    5. To make a suggestion question, press the 'Suggestion' icon on the toolbar (file icon with + and - inside it).
+    6. This will open a markdown code block which you can edit, and thus propose the change to the PR submitter.
     7. Press `Start a review`/`Add review comment` (if already started) to save the specific comment.
 4. To make general comments, e.g. for repeated or broad suggestions, press the green `Review changes` button in the top right.
-   * Any comments written in the box are saved until you complete the review
-   * You can repeatedly open the comment box as many times as you want throughout hte review until you're finished
+   * Any comments written in the box are saved until you complete the review.
+   * You can repeatedly open the general comment box as many times as you want throughout the review until you are finished and press `Submit review`.
 5. To complete the review press the green `Review changes` button, leave any final general comments, select approval/request changes as necessary and press `Submit review`.
-   1. All specific line changes will also be saved in the review.
+   * All specific line changes will also be saved in the review.
 
 ## AncientMetagenomeDir specific procedures
 
@@ -106,17 +116,57 @@ Here you should check the following
 
 ## Checking the metadata file
 
+The review can be considered to consist of two stages, however both can be combined into a single review.
+
 ### Consistency Check
 
 The first step for reviewing the metadata entries is to go through each column and check that each entry matches the criteria in the columns guidelines on corresponding README.
 
 For example:
 
-* Does the [project name]  match the format of `surnameYYY`, without punctuation nor accents?
-* Do the latitude and longitude columns extend no more than 4 decimals?
+* Does the [project name](https://github.com/SPAAM-community/AncientMetagenomeDir/tree/master/ancientmetagenome-hostassociated#project_name)  match the format of `surnameYYY`, without punctuation nor accents?
+* Do the [latitude and longitude](https://github.com/SPAAM-community/AncientMetagenomeDir/tree/master/ancientmetagenome-hostassociated#latitude) columns extend no more than 4 decimals?
+* Does the site name already (partially) exist in the database, and is consistent with previous publications? 
+* Are all the DOIs the same across all newly added lines (i.e., has an excel drag-down error converted them to incremented numbers)?
 
-For small typo fixes we generally recommend making the suggestion using procedure described above with the blue button, however if there are systematic errors leave this in the general review box instead. Complete the consistency check so all feedback is there for the submitter, however if there are many systematic errors do not proceed to the accuracy check step until these have been resolved (It is OK to combine consistency feedback and accuracy feedback if there are only a few minor consistency issues).
+For small typo fixes we generally recommend making the suggestion using procedure described above with the blue button, however if there are systematic errors leave this in the general review box instead. 
+
+We ask you to please complete the consistency check (i.e. all columns/samples) so all feedback is there for the submitter to correct, however if there are many systematic errors do not proceed to the _accuracy_ check step until these have been resolved (It is OK to combine consistency feedback and accuracy feedback if there are only a few minor consistency issues).
+
+### Accuracy Check
+
+Once the consistency check is completed, you then need to go through and check the accuracy of each column's new entries against what is actually reported in the paper, paper SI, or data repository.
+
+Examples of things to check (but not limited to!):
+
+1. Does the DOI take you to the correct paper?
+2. Does searching the latitude/longitude values on Google Maps take you to the correct (approximate) location described in the paper?
+3. Is the site name is correct, or is it consistent with samples already in the list from the same site?
+4. Do sample names match both reported in the paper and the sequencing data repository metadata table?
+5. Is the sample age correct (but rounded to the closest century)? Are there any modern samples that should be removed?
+7. Is the material type the same as reported in the publication?
+8. Do the sample accession IDs in the AncientMetagenomeDir list match those reported on the ENA/SRA table?
+
+## Once review completed
+
+### Changes to be made
+
+If there are changes to be made, when pressing `Submit review` press either `comment` or `request changes` to complete the review
+
+Ideally also let the submitter know (on slack) you've finished so you can discuss if there is anything unclear.
+
+the reviewer can re-request you to review once they've made the changes, and you can check all the changes are as you suggested/requested/
+
+### No more changes
+
+If there are no changes to be requested (or only minor cosmetic suggestions), when pressing `Submit review`, press `Approve`.
+
+Often people leave comments such as LGTM which stands for `Looks good to me!`, however this isn't necessary.
+
+You can then ask the submitter if they want to merge, or you can merge for them (button at the bottom of the conversation).
 
 ## Final comments
+
+Thank you very much for helping out! The more volunteers, the stronger the project and more useful it will become 💪.
 
 For any questions (simple or complex)!, doubts, help, advice, or suggestions, post a message in the #ancientmetagenomedir channel on the [SPAAM slack](https://spaam-community.github.io/#/home)!
