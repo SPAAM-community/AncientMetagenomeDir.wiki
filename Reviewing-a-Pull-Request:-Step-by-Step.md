@@ -28,7 +28,7 @@ Within a given PR page, you should a variety of information that should help you
 1. The tick boxes in the main description should tell you whether this is a `New Publication` or a `Correction` to an already existing sample metadata entry.
 2. The tick boxes will also indicate which AncientMetagenomeDir category the publication is for.
 3. The main description will also normally have the URL or DOI to the publication
-   * If only the DOI is present, just append [https://doi.org/](https://doi.org/) to the beginning, e.g., `10.1371/journal.ppat.1009886` becomes [`https://doi.org/10.1371/journal.ppat.1009886`](https://doi.org/10.1371/journal.ppat.1009886)
+   * If only the DOI is present, just append [`https://doi.org/](https://doi.org/`) to the beginning, e.g., `10.1371/journal.ppat.1009886` becomes [`https://doi.org/10.1371/journal.ppat.1009886`](https://doi.org/10.1371/journal.ppat.1009886)
    * If you use Chrome, you can use extensions such as `DOI Resolver` to make the link for you.
 4. The main description or the side bar will normally have the corresponding GitHub Issue
    * This is where the paper was originally recommended for inclusion
@@ -55,7 +55,7 @@ You can also check the discussion thread of a given PR itself. You should scroll
 
 * If you see **errors** reported for any of the lists:
   * follow up with the person who opened the PR whether the PR is ready yet or if they have any problems
-  * Message them by either leaving a comment or messaging them on the [SPAAM slack](https://spaam-community.github.io/about)
+  * Message them by either leaving a comment or messaging them on the [SPAAM slack](https://spaam-community.github.io/#/home)
 * If you see a **truncated** set of messages:
   * e.g. just a `All is good` message for only one of the lists and not all three
   * Message James on Slack or leave a comment pinging `@jfy133` to investigate
@@ -119,4 +119,4 @@ For small typo fixes we generally recommend making the suggestion using procedur
 
 ## Final comments
 
-For any questions (simple or complex)!, doubts, help, advice, or suggestions, post a message in the #ancientmetagenomedir channel on the [SPAAM slack](https://spaam-community.github.io/about)!
+For any questions (simple or complex)!, doubts, help, advice, or suggestions, post a message in the #ancientmetagenomedir channel on the [SPAAM slack](https://spaam-community.github.io/#/home)!
