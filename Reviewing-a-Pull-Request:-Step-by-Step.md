@@ -21,7 +21,7 @@ Each submission of metadata is 'proposed' by a GitHub **pull request** (also kno
 
 If there are any open PRs, these will be listed here, and will have the basic publication information in the title of the pull request, e.g. `Guellil2020` or `Add Ottoni 2021`.
 
-Click on a corresponding PR that does not have the `approved` label below the PR title that you wish to review.
+Click on a corresponding PR that **does not** have the `approved` label below the PR title that you wish to review (as these have already been reviewed 😉).
 
 ![Already reviewed and approved PR](https://github.com/SPAAM-community/AncientMetagenomeDir/raw/master/assets/tutorials/step_by_step_review/02-approved_example.png)
 
@@ -118,7 +118,7 @@ To review a PR, there are different ways of making feedback.
    * Any comments written in the box are saved until you complete the review.
    * You can repeatedly open the general comment box as many times as you want throughout the review until you are finished and press `Submit review`.
 
-                ![Files changed tab of PR page](https://github.com/SPAAM-community/AncientMetagenomeDir/raw/master/assets/tutorials/step_by_step_review/10-general_comments.png)
+        ![Files changed tab of PR page](https://github.com/SPAAM-community/AncientMetagenomeDir/raw/master/assets/tutorials/step_by_step_review/10-general_comments.png)
 
 5. To complete the review press the green `Review changes` button, leave any final general comments, select approval/request changes as necessary and press `Submit review`.
    * All specific line changes will also be saved in the review.
