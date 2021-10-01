@@ -2,9 +2,9 @@
 
 The AncientMetagenomeDir is a project led by the [SPAAM community](https://spaam-workshop.github.io/#/).
 
-As a part of the quality control steps to ensure the information added to the repository are as a accurate as possible, in addition to automated consistency checks, each submission undergoes peer-review by other members of the AncientMetagenomeDir project.
+As a part of the quality control steps to ensure the information added to the repository are as accurate as possible, in addition to automated consistency checks, each submission undergoes peer-review by other members of the AncientMetagenomeDir project.
 
-This walkthrough serves as a guide to how to peer-review submissions of sample (and in the future, library) metadata submissions.
+This walkthrough serves as a guide on how to peer-review submissions of sample (and in the future, library) metadata submissions.
 
 The directory is accessed via Github. To follow these instructions you will need:
 
@@ -27,7 +27,7 @@ Click on a corresponding PR that **does not** have the `approved` label below th
 
 ## Preparation or review
 
-Within a given PR page, you should a variety of information that should help you get ready.
+Within a given PR page, you will find a variety of information that should help you get ready.
 
 ![Contents of a PR](https://github.com/SPAAM-community/AncientMetagenomeDir/raw/master/assets/tutorials/step_by_step_review/03-example_pr_age.png)
 
@@ -36,7 +36,7 @@ Within a given PR page, you should a variety of information that should help you
 3. The main description will also normally have the URL or DOI to the publication.
    * If only the DOI is present, just append [`https://doi.org/`](https://doi.org/) to the beginning, e.g., `10.1371/journal.ppat.1009886` becomes [`https://doi.org/10.1371/journal.ppat.1009886`](https://doi.org/10.1371/journal.ppat.1009886).
    * If you use Chrome, you can use extensions such as `DOI Resolver` to make the link for you.
-   * Sometimes also links to the SRA/ENA project may also be posted.
+   * Sometimes links to the SRA/ENA project may also be posted.
 4. The main description or the right-hand side bar will normally have the corresponding GitHub Issue.
    * This is where the paper was originally recommended for inclusion.
    * It may include extra information or discussions that may be relevant.
@@ -44,7 +44,7 @@ Within a given PR page, you should a variety of information that should help you
 In addition, we suggest opening the following web pages (either as tabs or windows) before you start:
 
 1. The page of the journal article itself.
-2. Any possibly supplementary information (either PDF or tables) that you think may have any relevant information.
+2. Any potential supplementary information (either PDF or tables) that you think may have any relevant information.
 3. The project page of data of the given raw data repository (e.g., the ENA or SRA sequence read archives).
    * You may have to get the project accession ID from the journal article itself, or the pull request `archive_project_accession` column (see below).
    * For the ENA you can load the project's metadata table by searching for the project accession ID [here](https://www.ebi.ac.uk/ena/browser/). You may need to customise the columns to get all the necessary information (check an AncientMetagenomeDir list's README to see relevant columns).
@@ -165,7 +165,7 @@ Examples of things to check (but not limited to!):
 
 1. Does the DOI take you to the correct paper?
 2. Does searching the latitude/longitude values on Google Maps take you to the correct (approximate) location described in the paper?
-3. Is the site name is correct, or is it consistent with samples already in the list from the same site?
+3. Is the site name correct, or is it consistent with samples already in the list from the same site?
 4. Do sample names match both reported in the paper and the sequencing data repository metadata table?
 5. Is the sample age correct (but rounded to the closest century)? Are there any modern samples that should be removed?
 7. Is the material type the same as reported in the publication?
@@ -177,9 +177,9 @@ Examples of things to check (but not limited to!):
 
 If there are changes to be made, when pressing `Submit review` press either `comment` or `request changes` to complete the review
 
-Ideally also let the submitter know (on slack) you've finished so you can discuss if there is anything unclear.
+Ideally also let the submitter know (on slack) you've finished so you can discuss if anything is unclear.
 
-the reviewer can re-request you to review once they've made the changes, and you can check all the changes are as you suggested/requested/
+the reviewer can re-request you to review once they've made the changes, and you can check all the changes are as you suggested/requested.
 
 ### No more changes
 
@@ -193,4 +193,4 @@ You can then ask the submitter if they want to merge, or you can merge for them 
 
 Thank you very much for helping out! The more volunteers, the stronger the project and more useful it will become 💪.
 
-For any questions (simple or complex)!, doubts, help, advice, or suggestions, post a message in the #ancientmetagenomedir channel on the [SPAAM slack](https://spaam-community.github.io/#/home)!
+For any questions (simple or complex!), doubts, help, advice, or suggestions, post a message in the #ancientmetagenomedir channel on the [SPAAM slack](https://spaam-community.github.io/#/home)!
