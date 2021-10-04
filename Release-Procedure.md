@@ -91,7 +91,7 @@ Then press publish release!
 
 # Clean up
 
-1. Go to the Zenodo release, press the DOI badge of the latest release (above the 'Versions' panel on the right-hand side bar), and copy the 'Markdown' code.
+1. Go to the [Zenodo release](https://doi.org/10.5281/zenodo.3980833), press the DOI badge of the latest release (above the 'Versions' panel on the right-hand side bar), and copy the 'Markdown' code.
 2. Go back to the the releases page, and edit the release to add the markdown DOI code at the top of the description and press update.
 3. Back on in your cloned repository, delete the ZIP file.
 
