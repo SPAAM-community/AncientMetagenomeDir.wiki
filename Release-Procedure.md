@@ -67,6 +67,8 @@ Run the following command to make a `.zip` archive containing just the table dir
 zip -r AncientMetagenomeDir_v20_12.zip ancient*/ CHANGELOG.md README.md assets/analysis/live/*.svg
 ``` 
 
+> :warning: make sure to update the version!
+
 # Make Release
 
 Go to the [GitHub releases page](https://github.com/SPAAM-workshop/AncientMetagenomeDir/releases), press 'Draft New Release'.
