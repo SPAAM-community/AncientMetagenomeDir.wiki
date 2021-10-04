@@ -77,9 +77,11 @@ Also have in a separate tab the [AncientMetagenomeDir Pull Requests](https://git
 
 Fill in the release information as in this example:
 
-Tag: v20.09
-Release Title: v20.09: Ancient Ksour of Ouadane
-Describe this release: A release description with some basic stats (number of new publications, new samples, and sample totals), the full changelog of **this release**, and also the description for the corresponding UNESCO information page of the corresponding release name (see other releases as examples). Also include the github handles of all the people who made PRs, and also reviewed them (open each closed PR included this release, to get both lists of people).
+**Tag**: v20.09
+
+**Release Title**: v20.09: Ancient Ksour of Ouadane
+
+**Describe this release**: A release description with some basic stats (number of new publications, new samples, and sample totals), the full changelog of **this release**, and also the description for the corresponding UNESCO information page of the corresponding release name (see other releases as examples). Also include the github handles of all the people who made PRs, and also reviewed them (open each closed PR included this release, to get both lists of people).
 
 Upload the ZIP file in the 'Attach binaries' section.
 
