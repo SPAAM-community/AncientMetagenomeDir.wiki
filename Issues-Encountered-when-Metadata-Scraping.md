@@ -6,7 +6,9 @@ This page acts as a 'whiteboard' for people to note down common problems they ha
 
 # Issues
 
-## Sample Ages
+## Samples
+
+### Sample Ages
 
 - In many cases radiocarbon dates are reported inconsistently
   - No uncalibrated date
@@ -15,25 +17,28 @@ This page acts as a 'whiteboard' for people to note down common problems they ha
   - Reports in AD or BP (or both!?!!)
   - No calibration curve reported
 
-## Sample Codes
+### Sample Codes
 
 - In some cases sample codes reported in the manuscript are not the same codes that are used in data upload to ENA/SRA
 - Multiple sample codes within a paper, difficult to trace
 
-
-## Sample Collection Date
+### Sample Collection Date
 
 - Sample collection date is not frequently reported in manuscripts
 
-## Site latitude/longitude
+### Site latitude/longitude
 
 - The latitude/longitude coordinates of sites are not often reported
   - Issue when common site name and no additional locality information
 
-## Sequencing Data / Accession Codes
+### Sequencing Data / Accession Codes
 
 - Range of uploading data types (particularly single genomes)
 - Consensus sequences in github BEAST XML files, not on GenBank
 - Mapped reads only uploaded as FASTQ files
   - Not reproducible! What if I want to do different pre-proessing/mapping
 -Data stated to be consensus in article, but in GenBank/ENA it is raw data
+
+## Libraries
+
+- People upload e.g. BAM files with that have non-UDg and UDG-full reads merged together, so can't tell which is which.
