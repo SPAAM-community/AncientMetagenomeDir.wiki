@@ -43,4 +43,5 @@ This page acts as a 'whiteboard' for people to note down common problems they ha
 
 - People upload e.g. BAM files with that have non-UDg and UDG-full reads merged together, so can't tell which is which.
 - Discrepency between instrument model reported in paper vs ENA metadata
-- No record which libraries are UDG treated vs non-UDG treated
+- No record which libraries are UDG treated vs non-UDG treated (even though both were generated)
+- Discrepencies between seuqencing cycles reported in paper, and those detected during ENA processing
