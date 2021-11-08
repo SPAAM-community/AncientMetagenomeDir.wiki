@@ -41,7 +41,9 @@ This page acts as a 'whiteboard' for people to note down common problems they ha
 
 ## Libraries
 
-- People upload e.g. BAM files with that have non-UDg and UDG-full reads merged together, so can't tell which is which.
-- Discrepency between instrument model reported in paper vs ENA metadata
+- Each library gets it's own sample accession despite being from same sample [PRJEB35483]
+- People upload e.g. BAM files with that have non-UDg and UDG-full reads merged together, so can't tell which is which [PRJNA348634]
+- Discrepency between instrument model reported in paper vs ENA metadata [PRJNA688065]
 - No record which libraries are UDG treated vs non-UDG treated (even though both were generated)
-- Discrepencies between seuqencing cycles reported in paper, and those detected during ENA processing
+- Discrepencies between sequencing cycles reported in paper, and those detected during ENA processing [..can't remember...]
+- No library names [PRJEB32319]
