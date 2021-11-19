@@ -47,4 +47,4 @@ This page acts as a 'whiteboard' for people to note down common problems they ha
 - No record which libraries are UDG treated vs non-UDG treated (even though both were generated)
 - Discrepencies between sequencing cycles reported in paper, and those detected during ENA processing [..can't remember...]
 - No library names [PRJEB32319]
-- No polymerase or library construction information (just fill in, nothing about indexing etc)
+- No polymerase or library construction information (just fill in, nothing about indexing etc) [common]
