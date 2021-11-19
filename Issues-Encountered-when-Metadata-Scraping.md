@@ -48,3 +48,5 @@ This page acts as a 'whiteboard' for people to note down common problems they ha
 - Discrepencies between sequencing cycles reported in paper, and those detected during ENA processing [..can't remember...]
 - No library names [PRJEB32319]
 - No polymerase or library construction information (just fill in, nothing about indexing etc) [common]
+- Multiple sample/library names (e.g. theDir sample_name (from paper), ENA sample_alias ec., uploaded FASTQ files etc.) [PRJEB31971]
+  - Note: not necessarily bad if well reported in publication like this one - but can occur that paper doesn't match ENA data
