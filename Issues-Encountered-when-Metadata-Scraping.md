@@ -48,5 +48,6 @@ This page acts as a 'whiteboard' for people to note down common problems they ha
 - Discrepencies between sequencing cycles reported in paper, and those detected during ENA processing [PRJEB31971]
 - No library names [PRJEB32319]
 - No polymerase or library construction information (just fill in, nothing about indexing etc) [common]
+  - Citation chain that leads to non-relevant citation. E.g. [PRJEB41353] -> partialUDG treatment as per a  modified version of Rohland as described in Krause-Kyora 2018a, but the two protocols in KK2018 are for non-UDG or UDG full, Rohland not cited...
 - Multiple sample/library names (e.g. theDir sample_name (from paper), ENA sample_alias ec., uploaded FASTQ files etc.) [PRJEB31971]
   - Note: not necessarily bad if well reported in publication like this one - but can occur that paper doesn't match ENA data
