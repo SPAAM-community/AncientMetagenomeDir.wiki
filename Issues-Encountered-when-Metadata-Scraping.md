@@ -43,7 +43,7 @@ This page acts as a 'whiteboard' for people to note down common problems they ha
 
 - Each library gets it's own sample accession despite being from same sample [PRJEB35483]
 - People upload e.g. BAM files with that have non-UDg and UDG-full reads merged together, so can't tell which is which [PRJNA348634]
-- Discrepency between instrument model reported in paper vs ENA metadata [PRJNA688065]
+- Discrepency between instrument model reported in paper vs ENA metadata [PRJNA688065, PRJNA643812]
 - No record which libraries are UDG treated vs non-UDG treated (even though both were generated)
 - Discrepencies between sequencing cycles reported in paper, and those detected during ENA processing [PRJEB31971]
 - No library names [PRJEB32319]
@@ -51,3 +51,5 @@ This page acts as a 'whiteboard' for people to note down common problems they ha
   - Citation chain that leads to non-relevant citation. E.g. [PRJEB41353] -> partialUDG treatment as per a  modified version of Rohland as described in Krause-Kyora 2018a, but the two protocols in KK2018 are for non-UDG or UDG full, Rohland not cited...
 - Multiple sample/library names (e.g. theDir sample_name (from paper), ENA sample_alias ec., uploaded FASTQ files etc.) [PRJEB31971]
   - Note: not necessarily bad if well reported in publication like this one - but can occur that paper doesn't match ENA data
+- Sequencing Center doesn't match on ENA/SRA table compared to paper [PRJNA657304, PRJNA643812]
+  - Could be a brokerage system, but makes difficult to dientangle if looking for correlations
