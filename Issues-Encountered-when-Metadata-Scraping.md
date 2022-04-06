@@ -45,7 +45,7 @@ This page acts as a 'whiteboard' for people to note down common problems they ha
 - People upload e.g. BAM files with that have non-UDg and UDG-full reads merged together, so can't tell which is which [PRJNA348634]
 - Discrepency between instrument model reported in paper vs ENA metadata [PRJNA688065, PRJNA643812]
 - No record which libraries are UDG treated vs non-UDG treated (even though both were generated)
-- Discrepencies between sequencing cycles reported in paper, and those detected during ENA processing [PRJEB31971]
+- Discrepencies between sequencing cycles reported in paper, and those detected during ENA processing [PRJEB31971, PRJEB24499]
 - No library names [PRJEB32319]
 - No polymerase or library construction information (just fill in, nothing about indexing etc) [common]
   - Citation chain that leads to non-relevant citation. E.g. [PRJEB41353] -> partialUDG treatment as per a  modified version of Rohland as described in Krause-Kyora 2018a, but the two protocols in KK2018 are for non-UDG or UDG full, Rohland not cited...
