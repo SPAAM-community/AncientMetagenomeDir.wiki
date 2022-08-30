@@ -53,7 +53,7 @@ git commit -m "Update versions for release"
 git push
 ```
 
-Once pushed, monitor the GitHub repository for the GitHub Actions check on master until it goes green against the latest commit from 'actions-user' - this is to ensure you have the final stats images from the auto-updater. 
+Once pushed, **monitor the GitHub repository for the GitHub Actions check on master until it goes green** against the latest commit from 'actions-user' - this is to ensure you have the final stats images from the auto-updater. 
 
 Once you get the tick, pull the repository one last time:
 
