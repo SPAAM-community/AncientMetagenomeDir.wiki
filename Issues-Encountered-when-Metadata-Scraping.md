@@ -51,5 +51,7 @@ This page acts as a 'whiteboard' for people to note down common problems they ha
   - Citation chain that leads to non-relevant citation. E.g. [PRJEB41353] -> partialUDG treatment as per a  modified version of Rohland as described in Krause-Kyora 2018a, but the two protocols in KK2018 are for non-UDG or UDG full, Rohland not cited...; [PRJNA320875] Following Grahaham et al. 2016, who cites Meyer and Kircher with modifications reporeted in Heintzman 2015, but Heinztman 2015 reports no modifications..?
 - Multiple sample/library names some not reported in paper (e.g. theDir sample_name (from paper), ENA sample_alias ec., uploaded FASTQ files etc.) [PRJEB31971,PRJEB19769]
   - Note: not necessarily bad if well reported in publication like this one - but can occur that paper doesn't match ENA data
-- Sequencing Center doesn't match on ENA/SRA table compared to paper [PRJNA657304, PRJNA643812]
-  - Could be a brokerage system, but makes difficult to dientangle if looking for correlations
+- Report as paired-end sequencing, but only uploaded single FASTQ (presumably already merged?) [PRJEB45013]
+
+
+<br class="Apple-interchange-newline">[PRJEB45013](https://www.ebi.ac.uk/ena/browser/view/PRJEB45013)]
