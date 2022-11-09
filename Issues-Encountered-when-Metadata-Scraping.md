@@ -49,6 +49,7 @@ This page acts as a 'whiteboard' for people to note down common problems they ha
 - No library names [PRJEB32319]
 - No polymerase or library construction information (just fill in, nothing about indexing etc) [common]
   - Citation chain that leads to non-relevant citation. E.g. [PRJEB41353] -> partialUDG treatment as per a  modified version of Rohland as described in Krause-Kyora 2018a, but the two protocols in KK2018 are for non-UDG or UDG full, Rohland not cited...; [PRJNA320875] Following Grahaham et al. 2016, who cites Meyer and Kircher with modifications reporeted in Heintzman 2015, but Heinztman 2015 reports no modifications..?
+    - Or Guellil2022b -> Scheib2018 -> Rasmussen 2014 just to find the polymerase (and Ramussen 2014 is a variant of Meyer and Kircher...)...
 - Multiple sample/library names some not reported in paper (e.g. theDir sample_name (from paper), ENA sample_alias ec., uploaded FASTQ files etc.) [PRJEB31971,PRJEB19769]
   - Note: not necessarily bad if well reported in publication like this one - but can occur that paper doesn't match ENA data
 - Report as paired-end sequencing, but only uploaded single FASTQ (presumably already merged?) [PRJEB45013]
