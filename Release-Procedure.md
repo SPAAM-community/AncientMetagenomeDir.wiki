@@ -70,7 +70,7 @@ zip -r AncientMetagenomeDir_v20_12.zip ancient*/ CHANGELOG.md README.md assets/i
 Old version:
 
 ```bash
-zip -r AncientMetagenomeDir_v20_12.zip ancient*/ CHANGELOG.md README.md assets/analysis/live/*.svg
+zip -r AncientMetagenomeDir_v22_12.zip ancient*/ CHANGELOG.md README.md assets/images/figures/* assets/documentation/*
 ``` 
 
 > :warning: make sure to update the version in the ZIP name!
