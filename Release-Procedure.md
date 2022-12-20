@@ -20,6 +20,14 @@ cd AncientMetagenomeDir
 
 > :warning: if you are pulling (rather than cloning), make sure you're on the `master` branch.
 
+Run through the pre-release checks by running opening the following script in R, and running through each line.
+
+Make sure to read through the comments for certain exceptions.
+
+```txt
+assets/analysis/prerelease-validation.R
+````
+
 Update the `Latest Release` badge on ~line 6 of the `README` file, e.g.
 
 ```markdown
