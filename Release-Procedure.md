@@ -28,7 +28,7 @@ Rscript assets/analysis/prerelease-validation-crosstable.R  ancientmetagenome-ho
 Rscript assets/analysis/prerelease-validation-crosstable.R  ancientmetagenome-environmental/samples/ancientmetagenome-environmental_samples.tsv ancientmetagenome-environmental/libraries/ancientmetagenome-environmental_libraries.tsv ancientmetagenome-environmental/conflicts.csv
 ```
 
-Check for any rows that have unexpected numbers of `NA`s that indicate a bad joining (tip: normally filtering for NA on the `publication_doi` column will find anything that is dodgy). 
+Check for any rows that have unexpected numbers of `NA`s that indicate a bad joining (tip: normally filtering for NA on the `publication_doi` column will find anything that is dodgy; in most cases it's because the `sample_name` columns between samples and libraries are not exactly the same). 
 
 And open the following and run each step manually R, and running through each line.
 
