@@ -28,7 +28,7 @@ Rscript assets/analysis/prerelease-validation-manual.R  ancientmetagenome-hostas
 Rscript assets/analysis/prerelease-validation-manual.R  ancientmetagenome-environmental/samples/ancientmetagenome-environmental_samples.tsv ancientmetagenome-environmental/libraries/ancientmetagenome-environmental_libraries.tsv ancientmetagenome-environmental/conflicts.csv
 ```
 
-Check for any rows that have unexpected numbers of `NA`s that indicate a bad joining. 
+Check for any rows that have unexpected numbers of `NA`s that indicate a bad joining (tip: normally filtering for NA on the `publication_doi` column will find anything that is dodgy). 
 
 And open the following and run each step manually R, and running through each line.
 
