@@ -40,6 +40,14 @@ assets/analysis/prerelease-validation-withintable.R
 
 > :information_source: this has not been automated as often trying to work out why errors occur requires manual curation.
 
+Once no errors are found, you can run the following script to get the release statement - make sure to update the tags at the top before running!
+
+```bash
+Rscript assets/analysis/release-stats-statement-generator.R
+```
+
+(I would suggest double checking the numbers, but they should make sense).
+
 ## Release Preparation
 
 Update the `Latest Release` badge on ~line 6 of the `README` file, e.g.
