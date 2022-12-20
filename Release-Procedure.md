@@ -23,9 +23,9 @@ cd AncientMetagenomeDir
 Run through the pre-release checks by running the following script
 
 ```bash
-Rscript assets/analysis/prerelease-validation-manual.R  ancientsinglegenome-hostassociated/samples/ancientsinglegenome-hostassociated_samples.tsv ancientsinglegenome-hostassociated/libraries/ancientsinglegenome-hostassociated_libraries.tsv ancientsinglegenome-hostassociated/conflicts.csv
-Rscript assets/analysis/prerelease-validation-manual.R  ancientmetagenome-hostassociated/samples/ancientmetagenome-hostassociated_samples.tsv ancientmetagenome-hostassociated/libraries/ancientmetagenome-hostassociated_libraries.tsv ancientmetagenome-hostassociated/conflicts.csv
-Rscript assets/analysis/prerelease-validation-manual.R  ancientmetagenome-environmental/samples/ancientmetagenome-environmental_samples.tsv ancientmetagenome-environmental/libraries/ancientmetagenome-environmental_libraries.tsv ancientmetagenome-environmental/conflicts.csv
+Rscript assets/analysis/prerelease-validation-crosstable.R  ancientsinglegenome-hostassociated/samples/ancientsinglegenome-hostassociated_samples.tsv ancientsinglegenome-hostassociated/libraries/ancientsinglegenome-hostassociated_libraries.tsv ancientsinglegenome-hostassociated/conflicts.csv
+Rscript assets/analysis/prerelease-validation-crosstable.R  ancientmetagenome-hostassociated/samples/ancientmetagenome-hostassociated_samples.tsv ancientmetagenome-hostassociated/libraries/ancientmetagenome-hostassociated_libraries.tsv ancientmetagenome-hostassociated/conflicts.csv
+Rscript assets/analysis/prerelease-validation-crosstable.R  ancientmetagenome-environmental/samples/ancientmetagenome-environmental_samples.tsv ancientmetagenome-environmental/libraries/ancientmetagenome-environmental_libraries.tsv ancientmetagenome-environmental/conflicts.csv
 ```
 
 Check for any rows that have unexpected numbers of `NA`s that indicate a bad joining (tip: normally filtering for NA on the `publication_doi` column will find anything that is dodgy). 
@@ -35,7 +35,7 @@ And open the following and run each step manually R, and running through each li
 Make sure to read through the comments for certain exceptions.
 
 ```txt
-assets/analysis/prerelease-validation.R
+assets/analysis/prerelease-validation-withintable.R
 ````
 
 > :information_source: this has not been automated as often trying to work out why errors occur requires manual curation.
