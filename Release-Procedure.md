@@ -20,7 +20,13 @@ cd AncientMetagenomeDir
 
 > :warning: if you are pulling (rather than cloning), make sure you're on the `master` branch.
 
-Run through the pre-release checks by running opening the following script in R, and running through each line.
+Run through the pre-release checks by running the following script
+
+```bash
+Rscript assets/analysis/prerelease-validation-manual.R  ancientsinglegenome-hostassociated/samples/ancientsinglegenome-hostassociated_samples.tsv ancientsinglegenome-hostassociated/libraries/ancientsinglegenome-hostassociated_libraries.tsv ancientsinglegenome-hostassociated/conflicts.csv
+```
+
+And open the following and run each step manually R, and running through each line.
 
 Make sure to read through the comments for certain exceptions.
 
