@@ -24,7 +24,11 @@ Run through the pre-release checks by running the following script
 
 ```bash
 Rscript assets/analysis/prerelease-validation-manual.R  ancientsinglegenome-hostassociated/samples/ancientsinglegenome-hostassociated_samples.tsv ancientsinglegenome-hostassociated/libraries/ancientsinglegenome-hostassociated_libraries.tsv ancientsinglegenome-hostassociated/conflicts.csv
+Rscript assets/analysis/prerelease-validation-manual.R  ancientmetagenome-hostassociated/samples/ancientmetagenome-hostassociated_samples.tsv ancientmetagenome-hostassociated/libraries/ancientmetagenome-hostassociated_libraries.tsv ancientmetagenome-hostassociated/conflicts.csv
+Rscript assets/analysis/prerelease-validation-manual.R  ancientmetagenome-environmental/samples/ancientmetagenome-environmental_samples.tsv ancientmetagenome-environmental/libraries/ancientmetagenome-environmental_libraries.tsv ancientmetagenome-environmental/conflicts.csv
 ```
+
+Check for any rows that have unexpected numbers of `NA`s that indicate a bad joining. 
 
 And open the following and run each step manually R, and running through each line.
 
