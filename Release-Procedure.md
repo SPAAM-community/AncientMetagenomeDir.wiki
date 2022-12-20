@@ -1,10 +1,10 @@
-# Introduction
+## Introduction
 
 This document describes the release procedure for AncientMetagenomeDir. Releases are made periodically (~every three months) on the first day of a given month. Names of releases are derived from [this wiki page](https://github.com/SPAAM-workshop/AncientMetagenomeDir/wiki/Release-Name-List).
 
 :warning: this release procedure currently requires knowledge of command-line git and admin privileges, however this maybe made automatic using Github Actions in the future.
 
-# Preparation
+## Preparation
 
 Clone (or pull, if already cloned) the 'data-frozen' master (typically when a given release [milestone](https://github.com/SPAAM-workshop/AncientMetagenomeDir/milestones) is at 100%).
 
@@ -27,6 +27,10 @@ Make sure to read through the comments for certain exceptions.
 ```txt
 assets/analysis/prerelease-validation.R
 ````
+
+> :information_source: this has not been automated as often trying to work out why errors occur requires manual curation.
+
+## Release Preparation
 
 Update the `Latest Release` badge on ~line 6 of the `README` file, e.g.
 
@@ -77,7 +81,7 @@ zip -r AncientMetagenomeDir_v22_12.zip ancient*/ CHANGELOG.md README.md assets/i
 
 > :warning: make sure to update the version in the ZIP name!
 
-# Make Release
+## Make Release
 
 Go to the [GitHub releases page](https://github.com/SPAAM-workshop/AncientMetagenomeDir/releases), press 'Draft New Release'.
 
@@ -97,7 +101,7 @@ Upload the ZIP file in the 'Attach binaries' section.
 
 Then press publish release!
 
-# Clean up
+## Clean up
 
 1. Go to the [Zenodo release](https://doi.org/10.5281/zenodo.3980833), press the DOI badge of the latest release (above the 'Versions' panel on the right-hand side bar), and copy the 'Markdown' code.
 2. Go back to the the releases page, and edit the release to add the markdown DOI code at the top of the description and press update.
