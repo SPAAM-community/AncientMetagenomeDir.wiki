@@ -30,7 +30,13 @@ Rscript assets/analysis/prerelease-validation-crosstable.R  ancientmetagenome-en
 
 Check for any rows that have unexpected numbers of `NA`s that indicate a bad joining (tip: normally filtering for NA on the `publication_doi` column will find anything that is dodgy; in most cases it's because the `sample_name` columns between samples and libraries are not exactly the same). 
 
-And open the following and run each step manually R, and running through each line.
+Once checked and fix, you can clean up with
+
+```bash
+rm -r ancient*/conflicts*
+```
+
+Next we do another check by opening the following file and runnning each step manually in R, and running through each line step by step.
 
 Make sure to read through the comments for certain exceptions.
 
