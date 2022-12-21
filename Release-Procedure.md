@@ -154,9 +154,7 @@ Then press publish release!
     #### Ancient Single Genome: Host Associated
     
     #### Ancient Metagenome: Environmental
-    
-    #### Ancient Metagenome: Anthropogenic
-    
+        
     ### Changed
     
     ### Removed
