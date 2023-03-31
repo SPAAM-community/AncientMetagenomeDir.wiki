@@ -100,7 +100,8 @@ git pull
 Run the following command to make a `.zip` archive containing just the table directories (and contents, changelog, final images, and README(s)).
 
 ```bash
-zip -r AncientMetagenomeDir_v22_12.zip ancient*/ CHANGELOG.md README.md assets/images/figures/* assets/documentation/*
+VERSION=23.03.0
+zip -r AncientMetagenomeDir_"$VERSION".zip ancient*/ CHANGELOG.md README.md assets/images/figures/* assets/documentation/*
 ``` 
 
 > :warning: make sure to update the version in the ZIP name!
