@@ -126,7 +126,7 @@ Fill in the release information as in this example:
 
 Upload the ZIP file in the 'Attach binaries' section.
 
-Do **not** tick 'set as latest'! This will break the version pulling and parsing in AMDirT
+⚠ Do **not** tick 'set as latest'! This will break the version pulling and parsing in AMDirT
 
 Then press publish release!
 
