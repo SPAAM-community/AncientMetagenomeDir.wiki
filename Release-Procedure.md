@@ -86,7 +86,7 @@ to
 Push these changes to master
 
 ```bash
-git add README.md CHANGELOG.md
+git add README.md CHANGELOG.md assets/analysis/release-stats-statement-generator.R
 git commit -m "Update versions for release"
 git push
 ```
