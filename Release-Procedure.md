@@ -112,7 +112,7 @@ zip -r AncientMetagenomeDir_v"$VERSION".zip ancient*/ CHANGELOG.md README.md ass
 
 Go to the [GitHub releases page](https://github.com/SPAAM-workshop/AncientMetagenomeDir/releases), press 'Draft New Release'.
 
-Also have in a separate tab the [AncientMetagenomeDir Pull Requests](https://github.com/SPAAM-community/AncientMetagenomeDir/pulls) page
+It can also be useful to have open in a separate tab the [AncientMetagenomeDir Pull Requests](https://github.com/SPAAM-community/AncientMetagenomeDir/pulls) page open, so you can see the layout/structure of previous releases.
 
 Fill in the release information as in this example:
 
