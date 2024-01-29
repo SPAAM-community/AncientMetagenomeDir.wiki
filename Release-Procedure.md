@@ -48,7 +48,7 @@ assets/analysis/prerelease-validation-withintable.R
 
 Once no errors are found, you can run the following script to get the release statement.
 
-> :warning: make sure to update the version tags at the top before running!
+> :warning: make sure to update the version tags at the top of the R script before running!
 
 ```bash
 Rscript assets/analysis/release-stats-statement-generator.R
