@@ -116,8 +116,6 @@ Also have in a separate tab the [AncientMetagenomeDir Pull Requests](https://git
 
 Fill in the release information as in this example:
 
-:warning: Do **not** tick 'set as latest'! This will break the version pulling and parsing when running AMDirT locally!
-
 **Tag**: v20.09
 
 **Release Title**: v20.09: Ancient Ksour of Ouadane
@@ -127,6 +125,8 @@ Fill in the release information as in this example:
 > :bulb: You can use the script `assets/utility/release_stats_statement_generator.R` to generate the statistics statement for you.
 
 Upload the ZIP file in the 'Attach binaries' section.
+
+:warning: Do **not** tick 'set as latest'! This will break the version pulling and parsing when running AMDirT locally!
 
 Then press publish release!
 
