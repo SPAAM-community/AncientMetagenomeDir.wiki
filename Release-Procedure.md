@@ -2,7 +2,8 @@
 
 This document describes the release procedure for AncientMetagenomeDir. Releases are made periodically (~every three months) on the first day of a given month. Names of releases are derived from [this wiki page](https://github.com/SPAAM-workshop/AncientMetagenomeDir/wiki/Release-Name-List).
 
-:warning: this release procedure currently requires knowledge of command-line git and admin privileges, however this maybe made automatic using Github Actions in the future.
+> [!WARNING]
+> this release procedure currently requires knowledge of command-line git and admin privileges, however this maybe made automatic using Github Actions in the future.
 
 ## Preparation
 
@@ -18,7 +19,8 @@ Change into the pulled directory
 cd AncientMetagenomeDir
 ```
 
-> :warning: if you are pulling (rather than cloning), make sure you're on the `master` branch.
+> [!WARNING]
+> if you are pulling (rather than cloning), make sure you're on the `master` branch.
 
 Run through the pre-release checks by running the following script
 
@@ -44,11 +46,13 @@ Make sure to read through the comments for certain exceptions.
 assets/analysis/prerelease-validation-withintable.R
 ````
 
-> :information_source: this has not been automated as often trying to work out why errors occur requires manual curation.
+> [!NOTE]
+> this has not been automated as often trying to work out why errors occur requires manual curation.
 
 Once no errors are found, you can run the following script to get the release statement.
 
-> :warning: make sure to update the version tags at the top of the R script before running!
+> [!WARNING]
+> make sure to update the version tags at the top of the R script before running!
 
 ```bash
 Rscript assets/analysis/release-stats-statement-generator.R
@@ -105,8 +109,8 @@ Run the following command to make a `.zip` archive containing just the table dir
 VERSION=23.03.0
 zip -r AncientMetagenomeDir_v"$VERSION".zip ancient*/ CHANGELOG.md README.md assets/images/figures/* assets/documentation/*
 ``` 
-
-> :warning: make sure to update the version in the ZIP name!
+> [!WARNING]
+> make sure to update the version in the ZIP name!
 
 ## Make Release
 
@@ -122,11 +126,16 @@ Fill in the release information as in this example:
 
 **Describe this release**: A release description with some basic stats (number of new publications, new samples, and sample totals), the full changelog of **this release**, and also the description for the corresponding UNESCO information page of the corresponding release name (see other releases as examples). Also include the github handles of all the people who made PRs, and also reviewed them (open each closed PR included this release, to get both lists of people).
 
-> :bulb: You can use the script `assets/utility/release_stats_statement_generator.R` to generate the statistics statement for you.
+> [!TIP]
+> You can use the script `assets/utility/release_stats_statement_generator.R` to generate the statistics statement for you.
 
 Upload the ZIP file in the 'Attach binaries' section.
 
-:warning: Do **not** tick 'set as latest'! This will break the version pulling and parsing when running AMDirT locally!
+> [!CAUTION]
+> Do **not** tick 'set as latest'! This will break the version pulling and parsing when running AMDirT locally!
+
+> [!TIP]
+> If this accidentally happens, and after release you get errors with `amdirt viewer` such as: `packaging.version.InvalidVersion: Invalid version: 'latest'`, go to the [AncientMetagenomeDir tags page](https://github.com/SPAAM-community/AncientMetagenomeDir/tags), and delete the `latest` tag by pressing the triple dot menu next to the entry.
 
 Then press publish release!
 
