@@ -9,20 +9,23 @@ The AncientMetagenomeDir is a project led by the [SPAAM community](https://spaam
 * To have a Github account 
 * To be logged into that Github account 
 * Be a member of the SPAAM-workshop organization
-  * Contact any of the coreteam (@spaamworkshop/ancientmetagenomedir-coreteam) or James Fellows Yates (jfy133@gmail.com) to be added. 
+  * Contact any of the maintainers on the SPAAM slack (#ancientmetagenomedir) to be added. 
 
 ## Slides
 
+> [!WARNING]  
+> The presentation may be out of date
+
 The slides linked below were created by James Fellows Yates. All the content in this document was created based on these slides and patient discussions with the SPAAM community - thank you all! 
-* [A practical intro to Git(Hub) slides](https://hackmd.io/@jfy133/H19kmDalw#/)
-* [Pull Requests and Review slides](https://hackmd.io/@jfy133/B156Z2mfP#/)
+* [A practical intro to Git(Hub) slides](https://hackmd.io/@jfy133/H19kmDalw#/) [2022]
+* [Pull Requests and Review slides](https://hackmd.io/@jfy133/B156Z2mfP#/) [2022]
 
 ***
 
 # Selecting and assigning publications
 
 Samples to be added to the AncientMetagenomeDir must be from published studies, and entries should only include sample level information. Preprints often have not made data available and we make the assumption that peer-review has correctly evaluated any submitted metagenome as valid. Samples must also be accessible on public databases (e.g. EBI ENA or NCBI SRA).
-If would like to contribute already published work by others, rather than your own papers, there is a list of published works which are yet to be added to the AncientMetagenomeDir under the [Issues tab](https://github.com/SPAAM-workshop/AncientMetagenomeDir/issues). If the publication is not yet there (either under open or close issues), feel free to make an issue, and request feedback from (@spaamworkshop/ancientmetagenomedir-coreteam) so the community can evaluate if the publication is valid for inclusion.
+If would like to contribute already published work by others, rather than your own papers, there is a list of published works which are yet to be added to the AncientMetagenomeDir under the [Issues tab](https://github.com/SPAAM-workshop/AncientMetagenomeDir/issues). If the publication is not yet there (either under open or close issues), feel free to make an issue, so the community can evaluate if the publication is valid for inclusion.
 
 Once a publication is approved, and you've selected a publication you would like to add, you can select papers and assign it to your account (so others know you're working on it!):
 
@@ -48,7 +51,6 @@ Now you have made the branch make sure you are in it by checking what is written
 
 Within the branch you have created, navigate to the subdirectory the paper has been assigned to. This will be one of the following:  
 
-* ancientmetagenome-anthropogenic
 * ancientmetagenome-environmental
 * ancientmetagenome-hostassociated 
 * ancientsinglegenome-hostassociated 
@@ -73,7 +75,7 @@ This will open up the <ins>.tsv</ins> table in its raw form, copy the first line
 <img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/6.png" width=75%"
 </p>
 
-Paste this line into a new Excel workbook, this is where we will record all the information for easier copying. In Excel you can then resize the columns and freeze the top row etc. - Whatever makes it easier to work. Then start adding the data entries.
+Paste this line into your preferred spreadsheet tool (Microsoft Excel, LibreOffice Calc, Google Sheets etc.) , this is where we will record all the information for easier copying. In most spreadsheet otols you can then resize the columns and freeze the top row etc. - Whatever makes it easier to work. Then start adding the data entries.
 
 <p align=center>
 <img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/7.png" width=75%"
@@ -83,10 +85,13 @@ Paste this line into a new Excel workbook, this is where we will record all the 
 # Collect metadata
 
 If you haven’t already, go to the publication you are working on and have a quick read through, pull up the supplementary data etc. 
-When filling in the data, each sample from the publication will get a new row. For guidance on what information to add to each column see the <ins>README.md</ins> for a handy guide (each list, e.g. ancientmetagenome-anthropogenic has its own <ins>README.md</ins>, so make sure you’re checking the right one). 
+When filling in the data, each sample from the publication will get a new row.
+
+For guidance on what information to add to each column see the <ins>README.md</ins> for a handy guide (each list, e.g. ancientmetagenome-hostassociated has its own <ins>README.md</ins>, so make sure you’re checking the right one). 
 
 ## Some tips
-* Do not add spaces at the end of data entries, for example the "geo_loc_name" column is checked against a predetermined list of countries, so if you type “Netherlands ” rather than just “Netherlands” they’ll be an issue as it won’t match. 
+
+* Do not add spaces at the beginning or end of data entries, for example the "geo_loc_name" column is checked against a predetermined list of countries, so if you type “Netherlands ” rather than just “Netherlands” they’ll be an issue as it won’t match. 
   * To check the columns that must match a predetermined list see [AncientMetagenomeDir/assets/enums/](https://github.com/SPAAM-workshop/AncientMetagenomeDir/tree/master/assets/enums)
 
 * Recording the site latitude and longitude can be a bit tricky if not recorded in the paper. Here’s what you should do if this is the case:
@@ -101,7 +106,7 @@ When filling in the data, each sample from the publication will get a new row. F
   * If just a Country is listed as the sample location with no further information, input the coordinates of the middle of that particular Country but with no decimal places
 
 * All dates included will be the uncalibrated radiocarbon dates recorded to the nearest 100 years BP. 
-  * To help you with date conversions from those recorded in different formats, you can use this [Date Conversion tool](https://nikhausmann.shinyapps.io/BP_to_BC_and_more/) by [Nik Hausmann](https://twitter.com/NiklasHausmann). With this tool you can easily convert BC (or BEC) and AD (or CE) dates to BP. It's brilliant! 
+  * To help you with date conversions from those recorded in different formats, you can use this [Date Conversion tool](https://nikhausmann.shinyapps.io/BP_to_BC_and_more/) by [Nik Hausmann](https://twitter.com/NiklasHausmann). With this tool you can easily convert BC (or BCE) and AD (or CE) dates to BP. It's brilliant! 
 
   * When there is a date range given, I have been calculating the midpoint, and inputting that date into the tool linked above. For example, if the range is 1028 - 1172 CE, the mid point is 1100 CE. This is inputted into the Date Conversion tool under the AD to BP tab which comes out as 850 BP. This would be rounded up to 900BP for the database.
 
@@ -109,7 +114,7 @@ When filling in the data, each sample from the publication will get a new row. F
 
   * If the sample age is not reported, this sample should **not** be included. This is particularly relevant to sediment studies - taking a midpoint between two dated layers is not sufficient due to bioturbation
 
-* Be sure to record the correct <ins>archive_accession</ins>. Check out the <ins>.README</ins> where you’ll see a screenshot of where to find the secondary sample accession IDs within different databases. These  normally should be ‘SRA sample’ IDs (i.e. ERS or SRS for the ENA and NCBI SRA respectively), however please ask the coreteam if you are in doubt or have a different archive. **Careful:** You may have multiple ERS/SRS codes per sample as some people upload each library as a different ‘sample’. If this is the case be sure to include all the sample accessions comma separated list: ERRXXXX,ERRXXXXX,ERRXXXX. Always go with the sample accession rather than the run accession.
+* Be sure to record the correct <ins>archive_accession</ins>. Check out the <ins>.README</ins> where you’ll see a screenshot of where to find the secondary sample accession IDs within different databases. These  normally should be ‘SRA sample’ IDs (i.e. ERS or SRS for the ENA and NCBI SRA respectively), however please ask on Slack (#ancientmetagenomedir) if you are in doubt or have a different archive. **Careful:** You may have multiple ERS/SRS codes per sample as some people upload each library as a different ‘sample’. If this is the case be sure to include all the sample accessions comma separated list: ERRXXXX,ERRXXXXX,ERRXXXX. Always go with the sample accession rather than the run accession.
 
 * If you have more than one sample (e.g. a tooth and bone, tooth and calculus, two teeth) taken from the _same_ individual, this counts as _two data entries_ on two separate rows - just make sure you have got the <ins>sample_name</ins> down accurately. 
 
@@ -244,13 +249,13 @@ After the checks, if you get another red cross, repeat the steps listed in <ins>
 <img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/26.png" width=75%>
 </p>
 
-Request @spaam-workshop/ancientmetagenomdir-coreteam as a reviewer (see below) if you have any difficulties.
+Ask on the SPAAM slack #ancientmetagenomedir channel if you have any difficulties.
 
 ***
 
 # Request reviewers
 
-The final step is to request reviewers, click on your pull request and then click the little cog next to <ins>Reviewers</ins> on the right hand banner. To find reviewers, post a message in the slack group and find a willing volunteer! To add reviewers simply click their names in the drop down box shown below. If in doubt, request @spaam-workshop/ancientmetagenomedir-coreteam, or request a sub-field specific team (see the suggestions in the PR comment box).
+The final step is to request reviewers, click on your pull request and then click the little cog next to <ins>Reviewers</ins> on the right hand banner. To find reviewers, post a message in the slack group and find a willing volunteer! To add reviewers simply click their names in the drop down box shown below. If in doubt, ask on the SPAAM slack #ancientmetagenomedir channel.
 
 <p align=center>
 <img src="https://github.com/SPAAM-workshop/AncientMetagenomeDir/blob/master/assets/tutorials/step_by_step/27.png" width=75%>
