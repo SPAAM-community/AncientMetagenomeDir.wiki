@@ -1,4 +1,4 @@
-Originally written by Eleanor Green (@eg715), with contributions from the SPAAM Community
+Originally written by Eleanor Green (@eg715), with contributions from the SPAAM Community.
 
 ---
 
@@ -252,6 +252,85 @@ After the checks, if you get another red cross, repeat the steps listed in <ins>
 Ask on the SPAAM slack #ancientmetagenomedir channel if you have any difficulties.
 
 ***
+
+# Add library metadata
+
+Once you have passing tests for sample metadata, it's time to add metadata for library-level type of data.
+
+The good news, is this is normally much more straight forward than getting archaeological information, but also the SPAAM community provides additional tooling to make this is a much nicer experience.
+
+## Preparation
+
+During this tutorial we will be modifying a library-level metadata table. This is stored in the `library` folder of the corresponding AncientMetagenomeDir section (i.e., microbiomes, microbial genomes, or environmental DNA). Have this table open, and copy and paste the **entire** table into your preferred spreadsheet tool (as with the sample metadata instructions).
+
+In addition, we recommend to have open (if not already):
+
+- Publication itself
+- Publication supplementary information
+- The [ENA](https://www.ebi.ac.uk/ena/browser) or [SRA](https://www.ncbi.nlm.nih.gov/Traces/study/) run browsers, already with the corresponding project/study accession number added
+- The corresponding README for the library metadata table
+
+## Semi-Automated
+
+Once your sample-level metadata is validated, you can request a semi-pre-filled file that has most of the library metadata you need already prepared for you!
+
+You can request this by leaving a comment on the pull request with the following comment:
+
+> @spaam-bot please autofill <AncientMetagenomeDir Table of project>  <project key>
+
+For example:
+
+> @spaam-bot please autofill ancientmetagenome-hostassociated Fiorin2024
+
+After a few seconds, you will see a :eyes: emoji posted on your comment, to let you know the automated data scraping has began,
+
+![image](https://github.com/SPAAM-community/AncientMetagenomeDir/assets/17950287/00433ebd-cf5b-4a77-9866-39100aa5f3ec)
+
+And a minute or so later a new comment will be posted with a link you can press to download a ZIP file that will contain a file starting with `TEMPLATE_<...>`
+
+![image](https://github.com/SPAAM-community/AncientMetagenomeDir/assets/17950287/4fe0e11e-8bf8-45d2-bf0c-8d2fa81517b4)
+
+> [!NOTE]
+> If an error occurs, you'll get another message with instructions on what to do
+
+This file includes relevant library metadata from the ENA (and SRA) databases, that are already available alongside the FASTQ file files themselves. 
+
+Open the `TEMPLATE_` file in your preferred spreadsheet manager, and start filling it in (but note the instructions below about [additional metadata](@#additional-metadata)!) - just as you have down with the sample metadata sheet above! There are dedicated README file with column descriptions for the library metadata tables too :).
+
+> [!IMPORTANT]
+> It is also critical to **verify** that the pre-filled columns are _also_ correct! In some cases the information on the ENA will be _incorrect_ (e.g. very often the Instrument Platform column!)
+
+## Manual
+
+In some cases, the semi-automated library level table metadata scraping will fail, in this case we need to pull the metadata of the libraries and sequencing files ourselves.
+
+- If the publication you're adding has SRA/ENA sample accession codes (i.e., starting with `ERS`/`SRS`), 
+  - Look for the project accession code (beginning e.g., with `PRJNA` or `PRJNB`)
+  - Search the accession code [ENA](https://www.ebi.ac.uk/ena/browser) or [SRA](https://www.ncbi.nlm.nih.gov/Traces/study/) run browsers
+  - Download the table in TSV or CSV format (whatever you prefer) and open in your favourite spreadsheet manager.
+    - Make sure to select all relevant columns with the `Show Column Selection` menu before downloading
+- If your publication has some other accession codes (i.e., from other databases), sorry but we can't automate that yet 😢.
+  - You will have to extract the information manually from the paper itself, like for sample metadata information (open the library metadata table, copy the header in a separate file, fill in the rows, copy the new rows back to the metadata table etc.)
+  - However, just like with sample metadata, we use the READMEs and JSON enums files to define specifications, so follow these for guidance
+
+# Additional Metadata
+
+In the AncientMetagenomeDir library-level table, there are columns that do not exist in the auto-generated table. 
+
+Some of these columns can be _inferred_ from columns in the auto-generated table. For example, finding whether a library had a UDG (USER-) enzyme treatment to (fully, or partially) remove damage MAY be described in the auto-generated table columns `library_construction_protocol
+` or `library_design_description`.
+
+In other cases, such as for finding information about `strand_type` or `library_polymerase`, you will have most likely search in the original publication method's section for this information. 
+
+In both cases, make sure to check the guidelines in the README and, if applicable, the corresponding column's [`enum`](https://github.com/SPAAM-community/AncientMetagenomeDir/tree/master/assets/enums) file.
+
+# Submitting the library table
+
+Once your library metadata is ready, go to your PR, open the corresponding file on your branch.
+
+Append your new metadata to the end of the library metadata, and make a commit (just as with the sample metadata).
+
+Once again your Pull Request will go through automated checks, and leave you comment if there is something wrong. Once you've got all green ticks, you can continue to human review!
 
 # Request reviewers
 
