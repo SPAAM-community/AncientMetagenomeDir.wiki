@@ -142,13 +142,6 @@ zip -r AncientMetagenomeDir_v"$VERSION".zip ancient*/ CHANGELOG.md README.md ass
 
 3. **IMPORTANT** upload the ZIP file in the 'Attach binaries' section.
 
-
-> [!CAUTION]
-> Do **not** tick 'set as latest'! This will break the version pulling and parsing when running AMDirT locally!
-
-> [!TIP]
-> If this accidentally happens, and after release you get errors with `amdirt viewer` such as: `packaging.version.InvalidVersion: Invalid version: 'latest'`, go to the [AncientMetagenomeDir tags page](https://github.com/SPAAM-community/AncientMetagenomeDir/tags), and delete the `latest` tag by pressing the triple dot menu next to the entry.
-
 4. Then press publish release!
 
 ## Clean up
