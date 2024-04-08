@@ -178,7 +178,7 @@ zip -r AncientMetagenomeDir_v"$VERSION".zip ancient*/ CHANGELOG.md README.md ass
     #### Ancient Single Genome: Host Associated
     
     #### Ancient Metagenome: Environmental
-        
+    
     ### Changed
     
     ### Removed
