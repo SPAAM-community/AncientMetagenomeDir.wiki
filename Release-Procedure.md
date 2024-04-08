@@ -131,7 +131,7 @@ The text should include:
 
 - a release description with some basic stats (number of new publications, new samples, and sample totals), 
 - the full changelog of **this release**, 
-- make sure in the include the github handles of all the people who made PRs, and also ideally who reviewed them if they've not made their own PR (open each closed PR included this release, to get both lists of people).
+    - make sure in the include the github handles of all the people who made PRs, and also ideally who reviewed them if they've not made their own PR (open each closed PR included this release, to get both lists of people).
 - and also the description for the corresponding [UNESCO information page](https://whc.unesco.org/en/list/) of the corresponding release name (see other releases as examples). 
 
 > [!TIP]
