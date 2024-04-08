@@ -189,7 +189,7 @@ zip -r AncientMetagenomeDir_v"$VERSION".zip ancient*/ CHANGELOG.md README.md ass
 5. Push changes
 
     ```bash
-    git add README.md
-    git commit -m "Update release info"
+    git add CHANGELOG.md
+    git commit -m "Update post-release info"
     git push
     ```
