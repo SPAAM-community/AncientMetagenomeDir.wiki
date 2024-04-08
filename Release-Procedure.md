@@ -125,7 +125,14 @@ Fill in the release information as in this example:
 
 **Release Title**: v20.09: Ancient Ksour of Ouadane
 
-**Describe this release**: A release description with some basic stats (number of new publications, new samples, and sample totals), the full changelog of **this release**, and also the description for the corresponding UNESCO information page of the corresponding release name (see other releases as examples). Also include the github handles of all the people who made PRs, and also reviewed them (open each closed PR included this release, to get both lists of people).
+**Describe this release**: 
+
+The text should include:
+
+- a release description with some basic stats (number of new publications, new samples, and sample totals), 
+- the full changelog of **this release**, 
+- and also the description for the corresponding UNESCO information page of the corresponding release name (see other releases as examples). 
+- Also include the github handles of all the people who made PRs, and also ideally who reviewed them if they've not made their own PR (open each closed PR included this release, to get both lists of people).
 
 > [!TIP]
 > You can use the script `assets/utility/release_stats_statement_generator.R` to generate the statistics statement for you.
