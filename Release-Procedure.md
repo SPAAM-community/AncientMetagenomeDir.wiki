@@ -121,7 +121,7 @@ zip -r AncientMetagenomeDir_v"$VERSION".zip ancient*/ CHANGELOG.md README.md ass
 
 2. Fill in the release information as in this example:
 
-    **Tag**: v20.09
+    **Tag**: v20.09.0
 
     **Release Title**: v20.09: Ancient Ksour of Ouadane
 
