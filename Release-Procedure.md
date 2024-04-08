@@ -59,7 +59,7 @@ Once no errors are found, you can run the following script to get the release st
 Rscript assets/analysis/release-stats-statement-generator.R
 ```
 
-(I would suggest double checking the numbers, but they should make sense).
+I would suggest double checking the numbers, but they should make sense. Also note this script also prints some social media release announcement text (see last section).
 
 ## Release Preparation
 
@@ -131,7 +131,7 @@ zip -r AncientMetagenomeDir_v"$VERSION".zip ancient*/ CHANGELOG.md README.md ass
 
     The text should include:
 
-    - a release description with some basic stats (number of new publications, new samples, and sample totals), 
+    - a release description with some basic stats (number of new publications, new samples, and sample totals - take from 'RELEASE ANNOUNCEMENT' section of the `release-stats-statement-generator.R`), 
     - the full changelog of **this release**, 
         - make sure in the include the github handles of all the people who made PRs, and also ideally who reviewed them if they've not made their own PR (open each closed PR included this release, to get both lists of people).
     - and also the description for the corresponding [UNESCO information page](https://whc.unesco.org/en/list/) of the corresponding release name (see other releases as examples). 
@@ -188,3 +188,9 @@ zip -r AncientMetagenomeDir_v"$VERSION".zip ancient*/ CHANGELOG.md README.md ass
     git commit -m "Update post-release info"
     git push
     ```
+
+## Announcements
+
+You can then send to the SPAAM committee's social media team the social media announcment stuff from `release-stats-statement-generator.R` script. 
+
+Make sure to update the release name and list of contributors before sending to the committee!
