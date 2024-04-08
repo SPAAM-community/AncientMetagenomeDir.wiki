@@ -43,8 +43,9 @@ Next we do another check by opening the following file and runnning each step ma
 Make sure to read through the comments for certain exceptions.
 
 ```txt
-assets/analysis/prerelease-validation-withintable.R
+code assets/analysis/prerelease-validation-withintable.R
 ````
+(Or open in Rstudio, or whatever R IDE is to your taste)
 
 > [!NOTE]
 > this has not been automated as often trying to work out why errors occur requires manual curation.
