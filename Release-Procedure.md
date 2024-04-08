@@ -87,6 +87,8 @@ to
 ## Release v20.12: Ancient City of Nessebar
 ```
 
+> [!TIP]
+> Note that the UNESCO release 'name' does not have to be the full name of the UNESCO entry, it can be shortened for aesthetic/pronouncability reasons (some can be very long)
 
 Push these changes to master
 
