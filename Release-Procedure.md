@@ -115,37 +115,37 @@ zip -r AncientMetagenomeDir_v"$VERSION".zip ancient*/ CHANGELOG.md README.md ass
 
 ## Make Release
 
-Go to the [GitHub releases page](https://github.com/SPAAM-workshop/AncientMetagenomeDir/releases), press 'Draft New Release'.
+1. Go to the [GitHub releases page](https://github.com/SPAAM-workshop/AncientMetagenomeDir/releases), press 'Draft New Release'.
 
-It can also be useful to have open in a separate tab the [AncientMetagenomeDir Releases](https://github.com/SPAAM-community/AncientMetagenomeDir/releases) page open, so you can see the layout/structure of previous releases.
+    It can also be useful to have open in a separate tab the [AncientMetagenomeDir Releases](https://github.com/SPAAM-community/AncientMetagenomeDir/releases) page open, so you can see the layout/structure of previous releases.
 
-Fill in the release information as in this example:
+2. Fill in the release information as in this example:
 
-**Tag**: v20.09
+    **Tag**: v20.09
 
-**Release Title**: v20.09: Ancient Ksour of Ouadane
+    **Release Title**: v20.09: Ancient Ksour of Ouadane
 
-**Describe this release**: 
+    **Describe this release**: 
 
-The text should include:
+    The text should include:
 
-- a release description with some basic stats (number of new publications, new samples, and sample totals), 
-- the full changelog of **this release**, 
-    - make sure in the include the github handles of all the people who made PRs, and also ideally who reviewed them if they've not made their own PR (open each closed PR included this release, to get both lists of people).
-- and also the description for the corresponding [UNESCO information page](https://whc.unesco.org/en/list/) of the corresponding release name (see other releases as examples). 
+    - a release description with some basic stats (number of new publications, new samples, and sample totals), 
+    - the full changelog of **this release**, 
+        - make sure in the include the github handles of all the people who made PRs, and also ideally who reviewed them if they've not made their own PR (open each closed PR included this release, to get both lists of people).
+    - and also the description for the corresponding [UNESCO information page](https://whc.unesco.org/en/list/) of the corresponding release name (see other releases as examples). 
 
-> [!TIP]
-> You can use the script `assets/utility/release_stats_statement_generator.R` to generate the statistics statement for you.
+    > [!TIP]
+    > You can use the script `assets/utility/release_stats_statement_generator.R` to generate the statistics statement for you.
 
-Upload the ZIP file in the 'Attach binaries' section.
+3. Upload the ZIP file in the 'Attach binaries' section.
 
-> [!CAUTION]
-> Do **not** tick 'set as latest'! This will break the version pulling and parsing when running AMDirT locally!
+    > [!CAUTION]
+    > Do **not** tick 'set as latest'! This will break the version pulling and parsing when running AMDirT locally!
 
-> [!TIP]
-> If this accidentally happens, and after release you get errors with `amdirt viewer` such as: `packaging.version.InvalidVersion: Invalid version: 'latest'`, go to the [AncientMetagenomeDir tags page](https://github.com/SPAAM-community/AncientMetagenomeDir/tags), and delete the `latest` tag by pressing the triple dot menu next to the entry.
+    > [!TIP]
+    > If this accidentally happens, and after release you get errors with `amdirt viewer` such as: `packaging.version.InvalidVersion: Invalid version: 'latest'`, go to the [AncientMetagenomeDir tags page](https://github.com/SPAAM-community/AncientMetagenomeDir/tags), and delete the `latest` tag by pressing the triple dot menu next to the entry.
 
-Then press publish release!
+4. Then press publish release!
 
 ## Clean up
 
