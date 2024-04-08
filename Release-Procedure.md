@@ -134,16 +134,18 @@ zip -r AncientMetagenomeDir_v"$VERSION".zip ancient*/ CHANGELOG.md README.md ass
         - make sure in the include the github handles of all the people who made PRs, and also ideally who reviewed them if they've not made their own PR (open each closed PR included this release, to get both lists of people).
     - and also the description for the corresponding [UNESCO information page](https://whc.unesco.org/en/list/) of the corresponding release name (see other releases as examples). 
 
-    > [!TIP]
-    > You can use the script `assets/utility/release_stats_statement_generator.R` to generate the statistics statement for you.
+> [!TIP]
+> You can use the script `assets/utility/release_stats_statement_generator.R` to generate the statistics statement for you.
 
-3. Upload the ZIP file in the 'Attach binaries' section.
 
-    > [!CAUTION]
-    > Do **not** tick 'set as latest'! This will break the version pulling and parsing when running AMDirT locally!
+3. **IMPORTANT** upload the ZIP file in the 'Attach binaries' section.
 
-    > [!TIP]
-    > If this accidentally happens, and after release you get errors with `amdirt viewer` such as: `packaging.version.InvalidVersion: Invalid version: 'latest'`, go to the [AncientMetagenomeDir tags page](https://github.com/SPAAM-community/AncientMetagenomeDir/tags), and delete the `latest` tag by pressing the triple dot menu next to the entry.
+
+> [!CAUTION]
+> Do **not** tick 'set as latest'! This will break the version pulling and parsing when running AMDirT locally!
+
+> [!TIP]
+> If this accidentally happens, and after release you get errors with `amdirt viewer` such as: `packaging.version.InvalidVersion: Invalid version: 'latest'`, go to the [AncientMetagenomeDir tags page](https://github.com/SPAAM-community/AncientMetagenomeDir/tags), and delete the `latest` tag by pressing the triple dot menu next to the entry.
 
 4. Then press publish release!
 
